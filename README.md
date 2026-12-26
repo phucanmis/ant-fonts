@@ -9,7 +9,7 @@ The deprecated Ant Sans Mono is not included in the current distribution. The or
 
 ## Embed on a website
 
-After publishing the public repository phucanmis/ant-fonts and creating the immutable v1.1.0 tag, validate the CDN and import:
+Import the v1.1.0 release from the CDN:
 
     @import url("https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/sapvn4all.css");
 
@@ -21,7 +21,7 @@ Or use an HTML link to fonts.css for general-purpose usage:
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/fonts.css">
 
-These are **expected URLs only until the repository/tag and CDN are verified live**. Keep the URLs version-pinned. Updating requires a new release tag; never move a published tag.
+These URLs were verified live on 2026-12-26 in Chromium, Firefox and WebKit. Keep the URLs version-pinned. Updating requires a new release tag; never move a published tag.
 
 For offline use, copy fonts.css, sapvn4all.css and the entire web/ directory together, keeping relative paths. The CSS defines all weights and styles, no external dependencies, and font-display: swap. Segoe UI, Arial, Consolas and generic font fallback ensure text is visible when network font downloads fail. Exact visual appearance requires the intended font to load.
 

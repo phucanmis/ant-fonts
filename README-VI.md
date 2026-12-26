@@ -4,7 +4,7 @@ Bản tổng hợp v1.1.0 gồm **Ant Sans** cho giao diện/văn bản và **An
 
 **Repository đích:** https://github.com/phucanmis/ant-fonts (Public).
 
-Sau khi repository có tag v1.1.0 và CDN đã được xác nhận hoạt động, thay CSS cũ bằng:
+Thay CSS cũ bằng:
 
     @import url('https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/sapvn4all.css');
 
@@ -14,7 +14,7 @@ Sau khi repository có tag v1.1.0 và CDN đã được xác nhận hoạt độ
         --sapvn-font-code: "Ant Mono", "JetBrains Mono", Consolas, monospace;
     }
 
-File sapvn4all.css đã có sẵn các biến trên, chỉ cần import một dòng. Đây là URL dự kiến; không tuyên bố là live khi chưa publish.
+File sapvn4all.css đã có sẵn các biến trên, chỉ cần import một dòng. URL đã được kiểm tra hoạt động ngày 2026-12-26.
 
 ## Dùng offline / Electron
 

@@ -47,4 +47,8 @@ Both families pass the OpenType and Universal profiles with 0 FAIL; Ant Sans als
 - Installed desktop fonts in Windows, macOS or Linux applications, and SAPVN4ALL itself.
 - Google Fonts acceptance and name/trademark clearance.
 
-GitHub Actions and CDN results are not recorded here; they can only be checked after publication.
+## After publication of v1.1.0 (commit f29e433)
+
+- GitHub Actions run 51894673308: all 7 jobs passed. Font checks and browser QA ran on Ubuntu, Windows and macOS; Fontspector OpenType and Universal ran on Ubuntu.
+- jsDelivr: both CSS files and all 22 WOFF2 files return 200 with the correct type and open CORS, and are byte-identical to the tag.
+- Chromium, Firefox and WebKit on Windows loaded all 36 weight/style combinations from the CDN.

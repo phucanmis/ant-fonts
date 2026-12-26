@@ -125,4 +125,4 @@ Advances, line metrics, character map, ligature features and all 167 terminal gl
 
 ## Not tested
 
-macOS, Linux, fonts installed in desktop applications, SAPVN4ALL, GitHub Actions and the CDN.
+Fonts installed in desktop applications, and SAPVN4ALL itself. CI and CDN results are in [LOCAL-VALIDATION.md](LOCAL-VALIDATION.md).
