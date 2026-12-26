@@ -1,0 +1,31 @@
+name: Release
+# Add .github/releases/<tag>.md on main to publish a release for an existing tag.
+# Existing releases are never changed.
+on:
+  push:
+    branches: [main]
+    paths: ['.github/releases/*.md']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Create missing releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for notes in .github/releases/*.md; do
+            tag=$(basename "$notes" .md)
+            git rev-parse -q --verify "refs/tags/$tag" >/dev/null || { echo "No tag $tag"; exit 1; }
+            if gh release view "$tag" >/dev/null 2>&1; then echo "$tag already released"; continue; fi
+            zip="ant-fonts-$tag.zip"
+            git archive --format=zip --prefix="ant-fonts-$tag/" -o "$zip" "$tag" \
+              fonts web fonts.css sapvn4all.css licenses LICENSE.md THIRD_PARTY_NOTICES.md README.md README-VI.md
+            sha256sum "$zip" > "$zip.sha256"
+            gh release create "$tag" "$zip" "$zip.sha256" --verify-tag --title "Ant Fonts $tag" --notes-file "$notes"
+          done
