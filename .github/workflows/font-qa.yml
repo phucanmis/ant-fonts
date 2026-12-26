@@ -25,6 +25,21 @@ jobs:
         with:
           name: glyph-qa-${{ matrix.os }}
           path: qa/verification.json
+  # Vendor-neutral Fontspector profiles: any FAIL breaks the build.
+  fontspector:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: fonttools/setup-fontspector@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: OpenType and Universal profiles
+        run: |
+          for dir in fonts/ant-sans/static fonts/ant-mono/static fonts/ant-mono/variable; do
+            for profile in opentype universal; do
+              fontspector --skip-network -p "$profile" -l fail "$dir"/*.ttf
+            done
+          done
   browser-qa:
     strategy:
       fail-fast: false
