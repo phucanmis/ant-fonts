@@ -14,6 +14,10 @@ from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.misc.roundTools import otRound
 from fontTools.ttLib.tables.ttProgram import Program
 from fontTools import subset
+from fontTools.otlLib.builder import buildStatTable
+from fontTools.pens.areaPen import AreaPen
+from fontTools.ttLib import newTable
+import pathops
 
 ROOT=Path(__file__).resolve().parent.parent
 WEIGHTS={100:'Thin',200:'ExtraLight',300:'Light',400:'Regular',500:'Medium',600:'SemiBold',700:'Bold',800:'ExtraBold'}
@@ -170,13 +174,174 @@ def soften(f):
             f['hmtx'][n]=(a,lsb)
     return changed
 
+def deltas(f,n):
+    """Explicit gvar deltas of a glyph, one list per master region."""
+    co,ctrl=f['glyf']._getCoordinatesAndControls(n,f['hmtx'].metrics)
+    ends=ctrl.endPts if not f['glyf'][n].isComposite() else list(range(len(co)-4))
+    out={}
+    for v in f['gvar'].variations.get(n,[]):
+        d=v.coordinates if None not in v.coordinates else iup_delta(v.coordinates,co,ends)
+        key=tuple(v.axes['wght']);assert set(v.axes)=={'wght'} and key not in out
+        out[key]=[tuple(x) for x in d]
+    return out
+
+def decompose_transformed(f):
+    """Turn mirrored or rotated references into plain outlines, with correct
+    contour direction in every master. The drawn shape is unchanged."""
+    gly=f['glyf'];done=[]
+    def outline(n):
+        # Coordinates and deltas; follows a plain single reference (italic macron).
+        g=gly[n];d=deltas(f,n)
+        if not g.isComposite():return copy.deepcopy(g),d
+        assert len(g.components)==1 and not hasattr(g.components[0],'transform'),n
+        c=g.components[0];src,sub=outline(c.glyphName);count=len(src.coordinates)
+        src.coordinates=GlyphCoordinates([(x+c.x,y+c.y) for x,y in src.coordinates]);merged={}
+        for k in set(d)|set(sub):
+            o=d.get(k,[(0,0)]*5);i=sub.get(k,[(0,0)]*(count+4))
+            merged[k]=[(x+o[0][0],y+o[0][1]) for x,y in i[:count]]+list(o[1:])
+        return src,merged
+    for n in f.getGlyphOrder():
+        g=gly[n]
+        if not g.isComposite() or not any(hasattr(c,'transform') for c in g.components):continue
+        assert len(g.components)==1,n
+        c=g.components[0];src,inner=outline(c.glyphName)
+        (xx,xy_),(yx,yy)=c.transform;outer=deltas(f,n);count=len(src.coordinates)
+        def turn(p):return (p[0]*xx+p[1]*yx,p[0]*xy_+p[1]*yy)
+        # A mirrored contour runs backwards: reverse it, keeping its first point.
+        order=[];start=0
+        for end in src.endPtsOfContours:
+            pts=list(range(start,end+1));order+=pts if xx*yy-xy_*yx>0 else pts[:1]+pts[:0:-1];start=end+1
+        new=copy.deepcopy(src)
+        new.coordinates=GlyphCoordinates([(turn(src.coordinates[i])[0]+c.x,turn(src.coordinates[i])[1]+c.y) for i in order]);new.coordinates.toInt()
+        new.flags=array.array('B',[src.flags[i]&0x41 for i in order])
+        variations=[]
+        for key in sorted(set(outer)|set(inner)):
+            o=outer.get(key,[(0,0)]*5);d=inner.get(key,[(0,0)]*(count+4))
+            moved=[(turn(d[i])[0]+o[0][0],turn(d[i])[1]+o[0][1]) for i in order]+list(o[1:])
+            variations.append(TupleVariation({'wght':key},[(otRound(x),otRound(y)) for x,y in moved]))
+        gly[n]=new;new.recalcBounds(gly);f['gvar'].variations[n]=variations;done.append(n)
+    return done
+
+def flatten_nested(f):
+    """Point nested composites directly at their outlines, including offsets in gvar."""
+    gly=f['glyf'];done=[]
+    def leaves(n):
+        g=gly[n];d=deltas(f,n);out=[]
+        for i,c in enumerate(g.components):
+            own={k:v[i] for k,v in d.items()}
+            if not gly[c.glyphName].isComposite():out.append((c,c.x,c.y,own));continue
+            for leaf,x,y,sub in leaves(c.glyphName):
+                out.append((leaf,c.x+x,c.y+y,{k:tuple(own.get(k,(0,0))[a]+sub.get(k,(0,0))[a] for a in (0,1)) for k in set(own)|set(sub)}))
+        return out
+    nested=[n for n in f.getGlyphOrder() if gly[n].isComposite() and any(gly[c.glyphName].isComposite() for c in gly[n].components)]
+    result={n:(leaves(n),deltas(f,n)) for n in nested}
+    for n,(parts,old) in result.items():
+        components=[]
+        for i,(leaf,x,y,_) in enumerate(parts):
+            c=copy.deepcopy(leaf);c.x=x;c.y=y;c.flags=0x4|(0x200 if i==0 and gly[n].components[0].flags&0x200 else 0);components.append(c)
+        regions=sorted(set(old)|{k for p in parts for k in p[3]})
+        f['gvar'].variations[n]=[TupleVariation({'wght':k},[p[3].get(k,(0,0)) for p in parts]+list(old.get(k,[(0,0)]*4)[-4:])) for k in regions]
+        gly[n].components=components;gly[n].recalcBounds(gly);done.append(n)
+    return done
+
+def anchor(x,y):
+    a=otTables.Anchor();a.Format=1;a.XCoordinate=x;a.YCoordinate=y;return a
+
+def add_mark_bases(f):
+    """Let marks attach to the dotted circle and to every ASCII letter."""
+    s=f['GPOS'].table.LookupList.Lookup[0].SubTable[0];cmap=f.getBestCmap()
+    bases=dict(zip(s.BaseCoverage.glyphs,s.BaseArray.BaseRecord));added=[]
+    wanted={'uni25CC':(660,60,(392,640))}
+    for ch in 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz':
+        tall=ch.isupper() or ch in 'bdfhklt'
+        wanted[cmap[ord(ch)]]=(730 if tall else 550,-180 if ch in 'gjpqy' else 0,None)
+    for n,(top,bottom,horn) in wanted.items():
+        if n in bases:continue
+        r=otTables.BaseRecord();r.BaseAnchor=[anchor(300,top),anchor(*horn) if horn else None,anchor(300,bottom)];bases[n]=r;added.append(n)
+    s.BaseCoverage.glyphs=sorted(bases,key=f.getGlyphID)
+    s.BaseArray.BaseRecord=[bases[n] for n in s.BaseCoverage.glyphs];s.BaseArray.BaseCount=len(bases)
+    return added
+
+def add_soft_dotted(f):
+    """Drop the dot of i-ogonek, i-dotbelow and Cyrillic i and je before top marks.
+    Appends one lookup; upstream lookups keep their order and content."""
+    table=f['GSUB'].table;lookups=table.LookupList.Lookup
+    ccmp=next(r.Feature.LookupListIndex[0] for r in table.FeatureList.FeatureRecord if r.FeatureTag=='ccmp')
+    chain=lookups[ccmp];model=chain.SubTable[0]
+    core=getattr(model,'ExtSubTable',model);assert core.InputCoverage[0].glyphs==['i','j']
+    multiple=otTables.MultipleSubst();multiple.mapping={'iogonek':['dotlessi','uni0328'],'uni1ECB':['dotlessi','dotbelowcomb'],'uni0456':['dotlessi'],'uni0458':['uni0237']}
+    look=otTables.Lookup();look.LookupType=2;look.LookupFlag=0;look.SubTable=[multiple];look.SubTableCount=1
+    if model is not core:
+        ext=otTables.ExtensionSubst();ext.Format=1;ext.ExtensionLookupType=2;ext.ExtSubTable=multiple;look.LookupType=7;look.SubTable=[ext]
+    lookups.append(look);table.LookupList.LookupCount=len(lookups)
+    # Same rules as i and j: a top mark directly, or after a mark below.
+    for i,sub in enumerate(list(chain.SubTable[:2])):
+        new=copy.deepcopy(sub);c=getattr(new,'ExtSubTable',new)
+        c.InputCoverage[0].glyphs=sorted(multiple.mapping,key=f.getGlyphID)
+        c.SubstLookupRecord[0].LookupListIndex=len(lookups)-1
+        chain.SubTable.insert(2+i,new)
+    chain.SubTableCount=len(chain.SubTable)
+
+def overlapping(f):
+    glyphs=f.getGlyphSet();out=set()
+    for n in f.getGlyphOrder():
+        g=f['glyf'][n]
+        if not g.isComposite() and g.numberOfContours<1:continue
+        path=pathops.Path();glyphs[n].draw(path.getPen(glyphSet=glyphs));pen=AreaPen(glyphs);glyphs[n].draw(pen)
+        path.simplify(fix_winding=True);filled=AreaPen();path.draw(filled)
+        if abs(abs(pen.value)-abs(filled.value))>2:out.add(n)
+    return out
+
+def flag_overlaps(f,names):
+    """Flag overlapping glyphs, so rasterizers do not cut white holes there."""
+    for n in f.getGlyphOrder():
+        g=f['glyf'][n]
+        if g.isComposite():
+            for c in g.components:c.flags&=~0x400
+            if n in names:g.components[0].flags|=0x400
+        elif g.numberOfContours>0:g.flags[0]=g.flags[0]&~0x40|(0x40 if n in names else 0)
+
+def align_arrow_masters(f):
+    """Upstream italic => and ==> start their ExtraBold contour at another point,
+    so Medium to Bold collapse. Reorder that master; the masters look the same."""
+    for n in ('equal_greater.liga','equal_equal_greater.liga'):
+        g=f['glyf'][n];base=list(g.coordinates);count=len(base)
+        if count!=14:continue # upright masters are compatible
+        for v in f['gvar'].variations[n]:
+            if v.axes['wght'][1]!=1:continue
+            assert None not in v.coordinates
+            master=[(p[0]+d[0],p[1]+d[1]) for p,d in zip(base,v.coordinates)]
+            master=master[12:]+master[:12]
+            v.coordinates=[(m[0]-p[0],m[1]-p[1]) for p,m in zip(base,master)]+list(v.coordinates[count:])
+
+def repair(f):
+    align_arrow_masters(f);decompose_transformed(f);flatten_nested(f);add_mark_bases(f);add_soft_dotted(f)
+
+def metadata(f,italic,weight):
+    """Windows-only names without redundant records, STAT and meta tables."""
+    name=f['name'];static='fvar' not in f
+    used={r.nameID for r in name.names}
+    name.names=[r for r in name.names if r.platformID==3]
+    assert used=={r.nameID for r in name.names},used
+    if weight in (400,700):
+        for i in (16,17):name.removeNames(nameID=i)
+    f['OS/2'].fsSelection|=1<<8 # weight/width/slope naming only
+    if static:
+        name.removeNames(nameID=25)
+        value={'value':weight,'name':WEIGHTS[weight],'flags':2 if weight==400 else 0}
+        if weight==400:value['linkedValue']=700
+        slope={'value':1,'name':'Italic','flags':0} if italic else {'value':0,'name':'Roman','flags':2,'linkedValue':1}
+        buildStatTable(f,[{'tag':'wght','name':'Weight','values':[value]},{'tag':'ital','name':'Italic','values':[slope]}],elidedFallbackName='Regular',macNames=False)
+        name.removeUnusedNames(f)
+    f['meta']=newTable('meta');f['meta'].data={'dlng':'Latn','slng':'Cyrl, Grek, Latn'}
+
 def rename(f,italic,weight=None):
     name=f['name'];v=weight is None; family='Ant Mono';weight=400 if v else weight
     sty=('Italic' if weight==400 else WEIGHTS[weight]+' Italic') if italic else WEIGHTS[weight]
     legacy=family if weight in (400,700) else family+' '+WEIGHTS[weight]
     legsty=('Bold Italic' if weight==700 and italic else 'Bold' if weight==700 else 'Italic' if italic else 'Regular')
     ps='AntMono-'+sty.replace(' ','')
-    vals={1:legacy,2:legsty,3:'1.000;ANT;'+ps,4:family+' '+sty,5:'Version 1.000',6:ps,7:'',8:'JetBrains (original), Ant Mono adaptation',10:'Derived from JetBrains Mono 2.211; softened geometric terminals and circular punctuation.',16:family,17:sty,25:'AntMono'+('Italic' if italic else 'Roman')}
+    vals={1:legacy,2:legsty,3:'1.100;ANT;'+ps,4:family+' '+sty,5:'Version 1.100',6:ps,7:'',8:'JetBrains (original), Ant Mono adaptation',10:'Derived from JetBrains Mono 2.211; softened geometric terminals and circular punctuation.',16:family,17:sty,25:'AntMono'+('Italic' if italic else 'Roman')}
     # Original copyright/designers/license records stay. Original trademark
     # statement is removed from derivative naming; attribution in README/OFL.
     for i,s in vals.items():
@@ -222,8 +387,9 @@ def rename(f,italic,weight=None):
     os2=f['OS/2'];os2.usWeightClass=weight;os2.achVendID='ANT '
     os2.fsSelection=(os2.fsSelection&~((1<<0)|(1<<5)|(1<<6)))|(1 if italic else 0)|(32 if weight==700 else 0)|(64 if weight!=700 and not italic else 0) # REGULAR follows nameID 2
     f['head'].macStyle=(1 if weight==700 else 0)|(2 if italic else 0)
-    f['head'].fontRevision=1.0
+    f['head'].fontRevision=1.1
     if 'DSIG' in f:del f['DSIG']
+    metadata(f,italic,weight)
 
 def main():
     pa=argparse.ArgumentParser();pa.add_argument('--root',type=Path,default=ROOT);a=pa.parse_args();root=a.root
@@ -231,14 +397,18 @@ def main():
     for italic in [False,True]:
         suffix='-Italic' if italic else ''
         orig=root/'source/upstream'/('JetBrainsMono'+suffix+'-Variable.ttf')
-        f=TTFont(orig);changes=soften(f);rename(f,italic)
+        f=TTFont(orig);changes=soften(f);repair(f);rename(f,italic)
         counts['italic' if italic else 'roman']=changes
         dest=root/'fonts/variable'/('AntMono'+suffix+'-Variable.ttf');dest.parent.mkdir(parents=True,exist_ok=True);f.save(dest)
+        # An outline may overlap at some weights only, so test the masters.
+        names=set()
+        for w in (100,400,800):names|=overlapping(instantiateVariableFont(TTFont(dest),{'wght':w}))
+        f=TTFont(dest);flag_overlaps(f,names);f.save(dest)
         wf=TTFont(dest);wf.flavor='woff2';(root/'web').mkdir(exist_ok=True);wf.save(root/'web'/(dest.stem+'.woff2'))
         print(dest.name,len(changes),'modified glyphs',flush=True)
         for w,weight in WEIGHTS.items():
             sf=instantiateVariableFont(TTFont(dest),{'wght':w},inplace=True)
-            rename(sf,italic,w)
+            rename(sf,italic,w);flag_overlaps(sf,overlapping(sf))
             sty=('Italic' if w==400 else weight+'Italic') if italic else weight
             sp=root/'fonts/static'/('AntMono-'+sty+'.ttf');sp.parent.mkdir(parents=True,exist_ok=True);sf.save(sp)
             sw=TTFont(sp);sw.flavor='woff2';sw.save(root/'web'/(sp.stem+'.woff2'))

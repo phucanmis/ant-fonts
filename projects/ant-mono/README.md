@@ -1,4 +1,4 @@
-# Ant Mono v1.0.0
+# Ant Mono v1.1.0
 
 A softly rounded coding typeface adapted independently from JetBrains Mono 2.211 under the SIL Open Font License 1.1. Pair Ant Mono with Ant Sans for a consistent application/terminal typography system.
 
@@ -27,4 +27,4 @@ python source/verify.py
 
 This is an initial programmatic design adaptation, not a manually redrawn font. Linux tooling and FreeType/HarfBuzz are used for verification. Windows, macOS and specific terminal apps still require real-world testing. No trademark/name availability search has been performed. No public repository has been published.
 
-2026-12-26 • version 1.0.0
+2026-12-26 • version 1.1.0

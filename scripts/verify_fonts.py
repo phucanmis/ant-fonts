@@ -2,6 +2,7 @@
 import argparse, hashlib, io, json, re, unicodedata as ud
 from pathlib import Path
 from fontTools.ttLib import TTFont
+from fontTools.pens.areaPen import AreaPen
 import uharfbuzz as hb
 ROOT=Path(__file__).resolve().parent.parent
 VI=set(range(0x1EA0,0x1EFA))|set(map(ord,'ĂăÂâĐđÊêÔôƠơƯưÁáÀàÃãÉéÈèÍíÌìÓóÒòÕõÚúÙùÝýỲỳĨĩŨũ'))|{0x300,0x301,0x302,0x303,0x306,0x309,0x31b,0x323,0x20ab}
@@ -33,6 +34,28 @@ def check_sans(p,f,font):
         shaped=glyph_shape(font,s)
         assert not {order[g[0]] for g in shaped}&{'i','j','iogonek','uni1ECB','.notdef'},(p,ascii(s),'dot kept or glyph missing')
         assert len(shaped)>1 and all(g[3] or g[4] for g in shaped[1:]),(p,ascii(s),'mark not attached')
+MONO_ATTACH=['J\u0301','m\u0303','i\u0323\u0301','\u012f\u0301','\u0456\u0301','\u0458\u0301','\u25cc\u0301','\u25cc\u0323']
+def ink(glyphs,n):
+    pen=AreaPen(glyphs);glyphs[n].draw(pen);return abs(pen.value)
+def check_mono(p,f):
+    """Regression checks for the Ant Mono 1.100 repairs that need no shaping."""
+    assert all(r.platformID==3 for r in f['name'].names),(p,'Macintosh name records')
+    assert f['OS/2'].fsSelection&(1<<8) and 'STAT' in f and 'meta' in f,(p,'WWS, STAT or meta')
+    gl=f['glyf']
+    for g in f.getGlyphOrder():
+        if gl[g].isComposite():
+            assert not any(hasattr(c,'transform') or gl[c.glyphName].isComposite() for c in gl[g].components),(p,g,'nested or transformed component')
+    if 'fvar' in f:
+        # The arrows must grow steadily with weight, never collapse between masters.
+        for n in ('equal_greater.liga','equal_equal_greater.liga'):
+            a=[ink(f.getGlyphSet(location={'wght':w}),n) for w in range(100,801,100)]
+            assert a==sorted(a),(p,n,'broken interpolation',a)
+def check_mono_marks(p,f,font):
+    order=f.getGlyphOrder()
+    for s in MONO_ATTACH:
+        shaped=glyph_shape(font,s)
+        assert not {order[g[0]] for g in shaped}&{'i','j','iogonek','uni1ECB','uni0456','uni0458','.notdef'},(p,ascii(s),'dot kept or glyph missing')
+        assert len(shaped)>1 and all(g[3] or g[4] for g in shaped[1:]),(p,ascii(s),'mark not attached',shaped)
 def inspect(p):
     f=TTFont(p);name=f['name'].getBestFamilyName();mono=name=='Ant Mono'
     assert name in ('Ant Sans','Ant Mono'), (p,name)
@@ -53,6 +76,7 @@ def inspect(p):
         nested=[g for g in f.getGlyphOrder() if gl[g].isComposite() and any(gl[c.glyphName].isComposite() for c in gl[g].components)]
         assert not nested,(p,'nested composites',nested)
         check_sans(p,f,font)
+    if mono:check_mono(p,f)
     for w in weights:
         if 'fvar' in f:font.set_variations({'wght':float(w)})
         # Ignore cluster offsets: they naturally differ between NFC and NFD.
@@ -62,6 +86,7 @@ def inspect(p):
         assert all(g[0]!=0 for g in glyph_shape(font,SAMPLE)),(p,w,'notdef in sample')
         if mono:
             assert f['post'].isFixedPitch
+            check_mono_marks(p,f,font)
             assert {a for a,b in f['hmtx'].metrics.values()}<={0,600,1200}
             assert sum(g[1] for g in glyph_shape(font,'i'*10))==sum(g[1] for g in glyph_shape(font,'W'*10))==6000
     rec={'file':p.relative_to(ROOT).as_posix(),'family':name,'cmap':len(cmap),'english_test_codepoints':len(EN),'vietnamese_test_codepoints':len(VI),'terminal_codepoints':len(TERM) if mono else 0,'weights_checked':weights,'result':'PASS'}

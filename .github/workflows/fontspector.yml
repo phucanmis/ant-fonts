@@ -23,12 +23,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: mkdir -p qa/fontspector
-      # Ant Sans must stay free of FAILs in the vendor-neutral profiles.
+      # Both families must stay free of FAILs in the vendor-neutral profiles.
       - name: Run OpenType and Universal profiles
-        if: matrix.family == 'Ant-Sans'
         run: |
-          fontspector --skip-network -p opentype -l warn --ghmarkdown qa/fontspector/Ant-Sans-opentype.md ${{ matrix.path }}/*.ttf
-          fontspector --skip-network -p universal -l warn --ghmarkdown qa/fontspector/Ant-Sans-universal.md ${{ matrix.path }}/*.ttf
+          fontspector --skip-network -p opentype -l warn --ghmarkdown qa/fontspector/${{ matrix.family }}-opentype.md ${{ matrix.path }}/*.ttf
+          fontspector --skip-network -p universal -l warn --ghmarkdown qa/fontspector/${{ matrix.family }}-universal.md ${{ matrix.path }}/*.ttf
       - name: Run Google Fonts profile
         run: fontspector -p googlefonts -l warn --ghmarkdown qa/fontspector/${{ matrix.family }}.md ${{ matrix.path }}/*.ttf
       - uses: actions/upload-artifact@v4

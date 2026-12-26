@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0 — 2026-12-26
+- Fixed the => and ==> ligatures, which collapsed in Medium, SemiBold and Bold Italic (inherited from JetBrains Mono 2.211).
+- Set overlap flags in the variable fonts, preventing white holes on macOS.
+- Soft dots now disappear under top accents; marks attach to all ASCII letters and the dotted circle.
+- Replaced nested and mirrored composites with direct references or plain outlines.
+- Added STAT and meta tables; cleaned up names and the WWS flag.
+- No changes to advances, line metrics, character map, terminal glyphs or ligature features.
+
 ## 1.0.0 — 2026-12-26
 - Fork JetBrains Mono 2.211 as Ant Mono.
 - Softened sharp line junctions with variable-compatible quadratic curves.

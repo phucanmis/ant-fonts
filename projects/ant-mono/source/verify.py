@@ -10,8 +10,8 @@ ROOT=Path(__file__).resolve().parent.parent
 VI=set(range(0x1EA0,0x1EFA))|set(map(ord,'ĂăÂâĐđÊêÔôƠơƯưÁáÀàÃãÉéÈèÍíÌìÓóÒòÕõÚúÙùÝýỲỳĨĩŨũ'))|{0x300,0x301,0x302,0x303,0x306,0x309,0x31b,0x323,0x20ab}
 TERMINAL=set(range(0x2500,0x25a0))|{0xe0a0,0xe0a1,0xe0a2,0xe0b0,0xe0b1,0xe0b2,0xe0b3}
 def outline(f,n):
- g=f['glyf'][n];co,ep,fl=g.getCoordinates(f['glyf']);return ([(otRound(x),otRound(y)) for x,y in co],list(ep),list(fl))
-def label(f):return f['name'].getDebugName(16)
+ g=f['glyf'][n];co,ep,fl=g.getCoordinates(f['glyf']);return ([(otRound(x),otRound(y)) for x,y in co],list(ep),[x&1 for x in fl])
+def label(f):return f['name'].getBestFamilyName()
 def verify(f,up,desc):
  c=f.getBestCmap();assert c==up.getBestCmap();assert VI<=set(c);assert TERMINAL<=set(c)
  assert f['post'].isFixedPitch and set(a for a,b in f['hmtx'].metrics.values())=={0,600,1200}
@@ -20,7 +20,8 @@ def verify(f,up,desc):
  assert (f['hhea'].ascent,f['hhea'].descent,f['hhea'].lineGap)==(up['hhea'].ascent,up['hhea'].descent,up['hhea'].lineGap)
  assert [r.FeatureTag for r in f['GSUB'].table.FeatureList.FeatureRecord]==[r.FeatureTag for r in up['GSUB'].table.FeatureList.FeatureRecord]
  assert [r.Feature.LookupListIndex for r in f['GSUB'].table.FeatureList.FeatureRecord]==[r.Feature.LookupListIndex for r in up['GSUB'].table.FeatureList.FeatureRecord]
- assert len(f['GSUB'].table.LookupList.Lookup)==len(up['GSUB'].table.LookupList.Lookup)
+ # One lookup is appended for soft-dotted letters.
+ assert len(f['GSUB'].table.LookupList.Lookup)==len(up['GSUB'].table.LookupList.Lookup)+1
  for cp in TERMINAL:
   n=c[cp];assert outline(f,n)==outline(up,n),(desc,hex(cp))
  return {'case':desc,'coverage':len(c),'vietnamese':len(VI),'terminal_glyphs_preserved':len(TERMINAL),'advance_metrics':'exactly upstream','GSUB_features':'preserved'}

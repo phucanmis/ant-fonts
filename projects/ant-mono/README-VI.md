@@ -1,4 +1,4 @@
-# Ant Mono 1.0.0
+# Ant Mono 1.1.0
 
 Ant Mono là font monospace dành cho lập trình, SSH, terminal và log; được chuyển thể độc lập từ JetBrains Mono 2.211 theo SIL Open Font License 1.1. Đây là bản thay thế được thiết kế mới cho Ant Sans Mono trước đây; hãy dùng Ant Sans cho UI và Ant Mono cho code.
 
@@ -55,4 +55,4 @@ python source/build.py
 python source/verify.py
 ```
 
-Phiên bản 1.0.0 · 2026-12-26
+Phiên bản 1.1.0 · 2026-12-26

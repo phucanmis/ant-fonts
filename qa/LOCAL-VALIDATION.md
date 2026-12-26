@@ -10,7 +10,7 @@ Host: Windows 11 Pro, Python 3.15, FontTools 4.61.1, Fontspector 1.9.3, Playwrig
 - WOFF2 and TTF agree on cmap, advances and names; every CSS URL resolves; checksums match qa/sha256.json.
 - No Vietnamese precomposed letter (U+1EA0–1EF9) exceeds the declared ascent/descent.
 - Browser QA on Windows: Chromium 161, Firefox 162 and WebKit 27.2 (Playwright builds) each load all 22 WOFF2 files and all 36 weight/style combinations. Text stays visible with WOFF2 blocked.
-- Clean rebuild from source: Ant Mono is identical apart from the build timestamp, so its original binaries are kept. Ant Sans was rebuilt for v1.1.0.
+- Both families were rebuilt from source for v1.1.0.
 
 ## Defects fixed before first publication
 
@@ -29,19 +29,18 @@ These fixes are commit c1284f8. Comparison with the unfixed fonts: glyph order, 
 | Group | FAIL before | FAIL after |
 | --- | --- | --- |
 | Ant Sans static | 58 | 4 |
-| Ant Mono static | 75 | 69 |
-| Ant Mono variable | 14 | 12 |
+| Ant Mono static | 75 | 17 |
+| Ant Mono variable | 14 | 4 |
 
 Remaining FAILs, none affecting Vietnamese or English:
 
 - Ant Sans: only the ExtraBlack style name and its weight 1000, kept on purpose.
-- Ant Mono: Google Fonts file, directory and name-table conventions.
+- Ant Mono: Google Fonts file and directory naming.
 - Language coverage: several Cyrillic languages in Ant Mono. Upstream also fails this check.
-- Inherited from JetBrains Mono: marks not attached to the dotted circle, 11 nested composites in Greek, Catalan and similar glyphs, and mirrored symbol components in the variable fonts.
 
-WARNs remain for unregistered vendor ID and outline details in both families, and for the missing meta table and three double-width arrows in Ant Mono.
+WARNs remain for unregistered vendor ID and outline details in both families, and for three double-width arrows and missing optional characters in Ant Mono.
 
-Ant Sans passes the OpenType and Universal profiles with 0 FAIL and 0 WARN. Details: [FONTSPECTOR-COMPARISON.md](FONTSPECTOR-COMPARISON.md).
+Both families pass the OpenType and Universal profiles with 0 FAIL; Ant Sans also has 0 WARN. Details: [FONTSPECTOR-COMPARISON.md](FONTSPECTOR-COMPARISON.md).
 
 ## Not tested
 

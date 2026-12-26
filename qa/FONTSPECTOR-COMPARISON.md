@@ -1,6 +1,6 @@
-# Ant Sans: Fontspector before and after, 2026-12-26
+# Fontspector before and after, 2026-12-26
 
-"Before" is commit c1284f8 (font version 1.000). "After" is the 20 static TTFs in fonts/ant-sans/static (font version 1.100), released as project v1.1.0.
+The first sections cover Ant Sans; [Ant Mono](#ant-mono) follows. "Before" is commit c1284f8 (font version 1.000). "After" is the 20 static TTFs in fonts/ant-sans/static (font version 1.100), released as project v1.1.0.
 
 Tool: Fontspector 1.9.3, run locally on Windows with `--skip-network`. Counts are individual messages. The web version of Fontspector groups and counts messages differently, so its totals (28 FAIL and 213 WARN before, Google Fonts profile) do not match these exactly.
 
@@ -85,7 +85,43 @@ The older project script, projects/ant-sans/source/verify.py, prints "NFD MISMAT
 
 ## Ant Mono
 
-The reports reviewed here cover Ant Sans only, and Ant Mono's binaries are unchanged. In the same tool Ant Mono has 0 FAIL in the OpenType profile. The Universal profile still reports three FAIL types in all 18 files: Macintosh names, nested components and transformed components. Google Fonts results are in [LOCAL-VALIDATION.md](LOCAL-VALIDATION.md).
+All 18 TTFs (16 static, 2 variable), font version 1.000 before and 1.100 after.
+
+| Profile | FAIL before | FAIL after | WARN before | WARN after |
+| --- | --- | --- | --- | --- |
+| OpenType | 0 | **0** | 55 | **36** |
+| Universal | 319 | **0** | 206 | **165** |
+| Google Fonts | 81 | **21** | 424 | **329** |
+
+### Rendering defects fixed
+
+| Problem | Fix |
+| --- | --- |
+| The `=>` and `==>` ligatures collapsed into blobs in Medium, SemiBold and Bold Italic. Inherited from JetBrains Mono 2.211. | Point order of the ExtraBold master aligned. Thin to Regular and ExtraBold look as before. |
+| 212 overlapping glyphs in the variable font had no overlap flag, which can show as white holes on macOS | Flags set |
+| i-ogonek, i-dotbelow and Cyrillic і and ј kept their dot under a top accent | Dot removed before top marks |
+| Marks did not attach to the dotted circle or to some ASCII letters, such as m̃ and J́ | Anchors added |
+| 11 nested and 9 mirrored or rotated composites (10 in italic), mishandled by some rasterizers | Converted to direct references or plain outlines, same shapes |
+
+Metadata: Macintosh names and redundant names removed, WWS bit set, STAT added to the static fonts and meta to all.
+
+Advances, line metrics, character map, ligature features and all 167 terminal glyphs are unchanged. Apart from the two arrows, no glyph shape changed by more than rounding.
+
+### Remaining FAILs (21)
+
+| Finding | Count | Why it stays |
+| --- | --- | --- |
+| shape_languages | 18 | Kazakh, Uzbek, Tajik and Turkmen Cyrillic letters are missing. They need new type design and are missing upstream too. |
+| canonical_filename | 2 | Google wants `AntMono[wght].ttf`. Brackets are awkward in URLs. |
+| dirname_matches_nameid_1 | 1 | Google Fonts repository layout only |
+
+### Remaining WARNs
+
+- **Intended:** three double-width arrows, long upstream ligature names, soft hyphen, separate static fonts, fixed-width metrics table size.
+- **Coverage:** no rupee sign, polytonic Greek or U+2028/2029. Adding them is new design work or changes the upstream character map.
+- **Inherited drawing:** alignment, jaggy, colinear, semi-vertical and overlapping segments, contour counts, háček construction, unused glyphs.
+- **Harmless:** the horn mark varies in position by weight together with its anchor, so it renders correctly. Two Medium faces have a tiny ogonek overlap below the flagging threshold.
+- **Registration and Google-only:** vendor ID and subset files.
 
 ## Not tested
 
