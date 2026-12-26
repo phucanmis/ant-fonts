@@ -1,0 +1,3624 @@
+{
+  "roman": {
+    "A": {
+      "old_points": 17,
+      "new_points": 37,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "Aogonek": {
+      "old_points": 34,
+      "new_points": 60,
+      "rounded_corners": 13,
+      "circular_dots": 0
+    },
+    "AE": {
+      "old_points": 20,
+      "new_points": 60,
+      "rounded_corners": 20,
+      "circular_dots": 0
+    },
+    "B": {
+      "old_points": 37,
+      "new_points": 49,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "Ccedilla": {
+      "old_points": 51,
+      "new_points": 59,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "D": {
+      "old_points": 22,
+      "new_points": 30,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "Eth": {
+      "old_points": 26,
+      "new_points": 42,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "Dcroat": {
+      "old_points": 26,
+      "new_points": 42,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "E": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "Eogonek": {
+      "old_points": 29,
+      "new_points": 59,
+      "rounded_corners": 15,
+      "circular_dots": 0
+    },
+    "F": {
+      "old_points": 10,
+      "new_points": 30,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "G": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "H": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "Hbar": {
+      "old_points": 16,
+      "new_points": 48,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "I": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "Iogonek": {
+      "old_points": 29,
+      "new_points": 59,
+      "rounded_corners": 15,
+      "circular_dots": 0
+    },
+    "J": {
+      "old_points": 18,
+      "new_points": 26,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "K": {
+      "old_points": 13,
+      "new_points": 39,
+      "rounded_corners": 13,
+      "circular_dots": 0
+    },
+    "L": {
+      "old_points": 6,
+      "new_points": 18,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "Lslash": {
+      "old_points": 10,
+      "new_points": 30,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "M": {
+      "old_points": 29,
+      "new_points": 49,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "N": {
+      "old_points": 18,
+      "new_points": 34,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "Eng": {
+      "old_points": 27,
+      "new_points": 43,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "O": {
+      "old_points": 32,
+      "new_points": 32,
+      "rounded_corners": 0,
+      "circular_dots": 0
+    },
+    "Ohorn": {
+      "old_points": 44,
+      "new_points": 52,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni01EA": {
+      "old_points": 51,
+      "new_points": 55,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "Oslash": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "OE": {
+      "old_points": 46,
+      "new_points": 70,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "P": {
+      "old_points": 22,
+      "new_points": 34,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "Thorn": {
+      "old_points": 23,
+      "new_points": 39,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "Q": {
+      "old_points": 38,
+      "new_points": 42,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "R": {
+      "old_points": 24,
+      "new_points": 42,
+      "rounded_corners": 9,
+      "circular_dots": 0
+    },
+    "Scedilla": {
+      "old_points": 62,
+      "new_points": 70,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni1E9E": {
+      "old_points": 35,
+      "new_points": 55,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni018F": {
+      "old_points": 37,
+      "new_points": 43,
+      "rounded_corners": 3,
+      "circular_dots": 0
+    },
+    "T": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "Tbar": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni0162": {
+      "old_points": 27,
+      "new_points": 51,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "U": {
+      "old_points": 18,
+      "new_points": 26,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "Uhorn": {
+      "old_points": 30,
+      "new_points": 46,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "Uogonek": {
+      "old_points": 39,
+      "new_points": 51,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "V": {
+      "old_points": 13,
+      "new_points": 25,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "W": {
+      "old_points": 37,
+      "new_points": 57,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "X": {
+      "old_points": 24,
+      "new_points": 44,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "Y": {
+      "old_points": 15,
+      "new_points": 31,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "Z": {
+      "old_points": 10,
+      "new_points": 30,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "a": {
+      "old_points": 40,
+      "new_points": 52,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "aogonek": {
+      "old_points": 56,
+      "new_points": 72,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "ae": {
+      "old_points": 74,
+      "new_points": 86,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "b": {
+      "old_points": 37,
+      "new_points": 53,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "ccedilla": {
+      "old_points": 49,
+      "new_points": 57,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "d": {
+      "old_points": 37,
+      "new_points": 53,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "eth": {
+      "old_points": 47,
+      "new_points": 67,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "dcaron": {
+      "old_points": 41,
+      "new_points": 65,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "dcroat": {
+      "old_points": 41,
+      "new_points": 65,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "e": {
+      "old_points": 36,
+      "new_points": 42,
+      "rounded_corners": 3,
+      "circular_dots": 0
+    },
+    "eogonek": {
+      "old_points": 55,
+      "new_points": 69,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "uni0259": {
+      "old_points": 36,
+      "new_points": 42,
+      "rounded_corners": 3,
+      "circular_dots": 0
+    },
+    "f": {
+      "old_points": 20,
+      "new_points": 44,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "g": {
+      "old_points": 45,
+      "new_points": 61,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "h": {
+      "old_points": 23,
+      "new_points": 39,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "dotlessi": {
+      "old_points": 10,
+      "new_points": 30,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "iogonek": {
+      "old_points": 39,
+      "new_points": 65,
+      "rounded_corners": 13,
+      "circular_dots": 0
+    },
+    "uni0237": {
+      "old_points": 14,
+      "new_points": 26,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "k": {
+      "old_points": 13,
+      "new_points": 39,
+      "rounded_corners": 13,
+      "circular_dots": 0
+    },
+    "l": {
+      "old_points": 15,
+      "new_points": 27,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "lslash": {
+      "old_points": 19,
+      "new_points": 39,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "m": {
+      "old_points": 40,
+      "new_points": 64,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "n": {
+      "old_points": 22,
+      "new_points": 38,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "eng": {
+      "old_points": 31,
+      "new_points": 47,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "o": {
+      "old_points": 32,
+      "new_points": 32,
+      "rounded_corners": 0,
+      "circular_dots": 0
+    },
+    "ohorn": {
+      "old_points": 44,
+      "new_points": 52,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni01EB": {
+      "old_points": 51,
+      "new_points": 55,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "oslash": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "oe": {
+      "old_points": 64,
+      "new_points": 72,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "p": {
+      "old_points": 38,
+      "new_points": 54,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "thorn": {
+      "old_points": 41,
+      "new_points": 65,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "q": {
+      "old_points": 37,
+      "new_points": 53,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "r": {
+      "old_points": 22,
+      "new_points": 38,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "scedilla": {
+      "old_points": 64,
+      "new_points": 72,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "germandbls": {
+      "old_points": 45,
+      "new_points": 57,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "longs": {
+      "old_points": 12,
+      "new_points": 20,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "t": {
+      "old_points": 19,
+      "new_points": 43,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "tbar": {
+      "old_points": 23,
+      "new_points": 55,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "tcaron": {
+      "old_points": 23,
+      "new_points": 55,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "uni0163": {
+      "old_points": 38,
+      "new_points": 70,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "u": {
+      "old_points": 18,
+      "new_points": 26,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uhorn": {
+      "old_points": 27,
+      "new_points": 37,
+      "rounded_corners": 5,
+      "circular_dots": 0
+    },
+    "uogonek": {
+      "old_points": 38,
+      "new_points": 50,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "v": {
+      "old_points": 13,
+      "new_points": 25,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "w": {
+      "old_points": 31,
+      "new_points": 51,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "x": {
+      "old_points": 24,
+      "new_points": 44,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "y": {
+      "old_points": 14,
+      "new_points": 28,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "z": {
+      "old_points": 10,
+      "new_points": 30,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "ordfeminine": {
+      "old_points": 42,
+      "new_points": 50,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0411": {
+      "old_points": 24,
+      "new_points": 40,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0413": {
+      "old_points": 6,
+      "new_points": 18,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni0490": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0414": {
+      "old_points": 23,
+      "new_points": 51,
+      "rounded_corners": 14,
+      "circular_dots": 0
+    },
+    "uni0416": {
+      "old_points": 22,
+      "new_points": 66,
+      "rounded_corners": 22,
+      "circular_dots": 0
+    },
+    "uni0417": {
+      "old_points": 47,
+      "new_points": 51,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "uni0418": {
+      "old_points": 18,
+      "new_points": 34,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni041B": {
+      "old_points": 16,
+      "new_points": 32,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni041F": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0423": {
+      "old_points": 14,
+      "new_points": 28,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "uni0424": {
+      "old_points": 44,
+      "new_points": 52,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0427": {
+      "old_points": 20,
+      "new_points": 32,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni0426": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni0428": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni0429": {
+      "old_points": 16,
+      "new_points": 48,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "uni040F": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni042C": {
+      "old_points": 22,
+      "new_points": 34,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni042A": {
+      "old_points": 24,
+      "new_points": 40,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni042B": {
+      "old_points": 26,
+      "new_points": 46,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni0409": {
+      "old_points": 34,
+      "new_points": 54,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni040A": {
+      "old_points": 30,
+      "new_points": 58,
+      "rounded_corners": 14,
+      "circular_dots": 0
+    },
+    "uni0404": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni042D": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni040B": {
+      "old_points": 24,
+      "new_points": 48,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni042E": {
+      "old_points": 36,
+      "new_points": 52,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni042F": {
+      "old_points": 24,
+      "new_points": 42,
+      "rounded_corners": 9,
+      "circular_dots": 0
+    },
+    "uni0402": {
+      "old_points": 33,
+      "new_points": 57,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni04E8": {
+      "old_points": 33,
+      "new_points": 41,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0431": {
+      "old_points": 41,
+      "new_points": 49,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0432": {
+      "old_points": 34,
+      "new_points": 46,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni0433": {
+      "old_points": 6,
+      "new_points": 18,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni0491": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0434": {
+      "old_points": 22,
+      "new_points": 50,
+      "rounded_corners": 14,
+      "circular_dots": 0
+    },
+    "uni0436": {
+      "old_points": 22,
+      "new_points": 66,
+      "rounded_corners": 22,
+      "circular_dots": 0
+    },
+    "uni0437": {
+      "old_points": 48,
+      "new_points": 52,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "uni0438": {
+      "old_points": 18,
+      "new_points": 34,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni043A": {
+      "old_points": 13,
+      "new_points": 39,
+      "rounded_corners": 13,
+      "circular_dots": 0
+    },
+    "uni043B": {
+      "old_points": 17,
+      "new_points": 33,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni043C": {
+      "old_points": 28,
+      "new_points": 48,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni043D": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni043F": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0442": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0444": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0447": {
+      "old_points": 20,
+      "new_points": 32,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni0446": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni0448": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni0449": {
+      "old_points": 16,
+      "new_points": 48,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "uni045F": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni044C": {
+      "old_points": 20,
+      "new_points": 32,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni044A": {
+      "old_points": 22,
+      "new_points": 38,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni044B": {
+      "old_points": 24,
+      "new_points": 44,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni0459": {
+      "old_points": 34,
+      "new_points": 54,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni045A": {
+      "old_points": 30,
+      "new_points": 58,
+      "rounded_corners": 14,
+      "circular_dots": 0
+    },
+    "uni0454": {
+      "old_points": 34,
+      "new_points": 42,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni044D": {
+      "old_points": 34,
+      "new_points": 42,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni045B": {
+      "old_points": 30,
+      "new_points": 58,
+      "rounded_corners": 14,
+      "circular_dots": 0
+    },
+    "uni044E": {
+      "old_points": 36,
+      "new_points": 52,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni044F": {
+      "old_points": 23,
+      "new_points": 41,
+      "rounded_corners": 9,
+      "circular_dots": 0
+    },
+    "uni0452": {
+      "old_points": 39,
+      "new_points": 71,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "uni04E9": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0394": {
+      "old_points": 17,
+      "new_points": 37,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "Theta": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "Lambda": {
+      "old_points": 15,
+      "new_points": 27,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "Xi": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "Sigma": {
+      "old_points": 15,
+      "new_points": 41,
+      "rounded_corners": 13,
+      "circular_dots": 0
+    },
+    "Psi": {
+      "old_points": 28,
+      "new_points": 44,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni03A9": {
+      "old_points": 42,
+      "new_points": 54,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni03CF": {
+      "old_points": 25,
+      "new_points": 59,
+      "rounded_corners": 17,
+      "circular_dots": 0
+    },
+    "alpha": {
+      "old_points": 36,
+      "new_points": 52,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "beta": {
+      "old_points": 42,
+      "new_points": 54,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "gamma": {
+      "old_points": 19,
+      "new_points": 35,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "delta": {
+      "old_points": 42,
+      "new_points": 52,
+      "rounded_corners": 5,
+      "circular_dots": 0
+    },
+    "epsilon": {
+      "old_points": 48,
+      "new_points": 52,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "zeta": {
+      "old_points": 32,
+      "new_points": 44,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "eta": {
+      "old_points": 22,
+      "new_points": 38,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "theta": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "iota": {
+      "old_points": 15,
+      "new_points": 27,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "lambda": {
+      "old_points": 14,
+      "new_points": 28,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "uni03BC": {
+      "old_points": 26,
+      "new_points": 38,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "xi": {
+      "old_points": 45,
+      "new_points": 53,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "pi": {
+      "old_points": 20,
+      "new_points": 44,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "rho": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03C2": {
+      "old_points": 33,
+      "new_points": 37,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "sigma": {
+      "old_points": 38,
+      "new_points": 46,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "tau": {
+      "old_points": 15,
+      "new_points": 31,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "phi": {
+      "old_points": 30,
+      "new_points": 42,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "psi": {
+      "old_points": 24,
+      "new_points": 40,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "omega": {
+      "old_points": 46,
+      "new_points": 50,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "alphatonos": {
+      "old_points": 40,
+      "new_points": 64,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni03D7": {
+      "old_points": 30,
+      "new_points": 54,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni2115": {
+      "old_points": 20,
+      "new_points": 44,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "zero": {
+      "old_points": 44,
+      "new_points": 48,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "one": {
+      "old_points": 11,
+      "new_points": 33,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "two": {
+      "old_points": 27,
+      "new_points": 37,
+      "rounded_corners": 5,
+      "circular_dots": 0
+    },
+    "three": {
+      "old_points": 32,
+      "new_points": 46,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "four": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "five": {
+      "old_points": 35,
+      "new_points": 49,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "six": {
+      "old_points": 34,
+      "new_points": 38,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "seven": {
+      "old_points": 9,
+      "new_points": 27,
+      "rounded_corners": 9,
+      "circular_dots": 0
+    },
+    "nine": {
+      "old_points": 34,
+      "new_points": 38,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "zero.zero": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni00B9": {
+      "old_points": 11,
+      "new_points": 33,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni00B2": {
+      "old_points": 25,
+      "new_points": 35,
+      "rounded_corners": 5,
+      "circular_dots": 0
+    },
+    "uni00B3": {
+      "old_points": 28,
+      "new_points": 44,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni2074": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni2075": {
+      "old_points": 32,
+      "new_points": 44,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni2076": {
+      "old_points": 32,
+      "new_points": 40,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni2077": {
+      "old_points": 9,
+      "new_points": 27,
+      "rounded_corners": 9,
+      "circular_dots": 0
+    },
+    "uni2079": {
+      "old_points": 32,
+      "new_points": 40,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "onehalf": {
+      "old_points": 47,
+      "new_points": 83,
+      "rounded_corners": 18,
+      "circular_dots": 0
+    },
+    "onequarter": {
+      "old_points": 30,
+      "new_points": 82,
+      "rounded_corners": 26,
+      "circular_dots": 0
+    },
+    "threequarters": {
+      "old_points": 44,
+      "new_points": 92,
+      "rounded_corners": 24,
+      "circular_dots": 0
+    },
+    "period": {
+      "old_points": 12,
+      "new_points": 16,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "comma": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "colon": {
+      "old_points": 24,
+      "new_points": 32,
+      "rounded_corners": 0,
+      "circular_dots": 2
+    },
+    "semicolon": {
+      "old_points": 18,
+      "new_points": 28,
+      "rounded_corners": 4,
+      "circular_dots": 1
+    },
+    "ellipsis": {
+      "old_points": 42,
+      "new_points": 48,
+      "rounded_corners": 0,
+      "circular_dots": 3
+    },
+    "exclam": {
+      "old_points": 20,
+      "new_points": 30,
+      "rounded_corners": 4,
+      "circular_dots": 1
+    },
+    "question": {
+      "old_points": 35,
+      "new_points": 47,
+      "rounded_corners": 5,
+      "circular_dots": 1
+    },
+    "bullet": {
+      "old_points": 12,
+      "new_points": 16,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "asterisk": {
+      "old_points": 60,
+      "new_points": 80,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "numbersign": {
+      "old_points": 32,
+      "new_points": 96,
+      "rounded_corners": 32,
+      "circular_dots": 0
+    },
+    "slash": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "backslash": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "braceleft": {
+      "old_points": 40,
+      "new_points": 52,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "braceright": {
+      "old_points": 40,
+      "new_points": 52,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "bracketleft": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "bracketright": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "hyphen": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "endash": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "emdash": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "underscore": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "quotedblbase": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "quotedblleft": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "quotedblright": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "guillemotleft": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "guillemotright": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "guilsinglleft": {
+      "old_points": 6,
+      "new_points": 18,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "guilsinglright": {
+      "old_points": 6,
+      "new_points": 18,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "quotedbl": {
+      "old_points": 12,
+      "new_points": 28,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "quotesingle": {
+      "old_points": 6,
+      "new_points": 14,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "dollar": {
+      "old_points": 52,
+      "new_points": 68,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "florin": {
+      "old_points": 29,
+      "new_points": 53,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "plus": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "equal": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "greater": {
+      "old_points": 13,
+      "new_points": 25,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "less": {
+      "old_points": 13,
+      "new_points": 25,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "asciitilde": {
+      "old_points": 30,
+      "new_points": 38,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "asciicircum": {
+      "old_points": 13,
+      "new_points": 25,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni00B5": {
+      "old_points": 26,
+      "new_points": 38,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "percent": {
+      "old_points": 54,
+      "new_points": 62,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "at": {
+      "old_points": 63,
+      "new_points": 79,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "ampersand": {
+      "old_points": 51,
+      "new_points": 63,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "bar": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni2113": {
+      "old_points": 41,
+      "new_points": 45,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "uni0374": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni02BC": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni02BA": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni02B9": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0308": {
+      "old_points": 24,
+      "new_points": 32,
+      "rounded_corners": 0,
+      "circular_dots": 2
+    },
+    "uni0307": {
+      "old_points": 12,
+      "new_points": 16,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "gravecomb": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "acutecomb": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni030B": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni030C.alt": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0302": {
+      "old_points": 7,
+      "new_points": 21,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "uni030C": {
+      "old_points": 7,
+      "new_points": 21,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "tildecomb": {
+      "old_points": 28,
+      "new_points": 36,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0304": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "hookabovecomb": {
+      "old_points": 15,
+      "new_points": 23,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni030F": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0312": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni031B": {
+      "old_points": 12,
+      "new_points": 20,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "dotbelowcomb": {
+      "old_points": 12,
+      "new_points": 16,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "uni0326": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0327": {
+      "old_points": 19,
+      "new_points": 27,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0328": {
+      "old_points": 17,
+      "new_points": 23,
+      "rounded_corners": 3,
+      "circular_dots": 0
+    },
+    "uni0336": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0338": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0307.case": {
+      "old_points": 12,
+      "new_points": 16,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "gravecomb.case": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "acutecomb.case": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni030B.case": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0302.case": {
+      "old_points": 7,
+      "new_points": 21,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "uni030C.case": {
+      "old_points": 7,
+      "new_points": 21,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "tildecomb.case": {
+      "old_points": 28,
+      "new_points": 36,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0304.case": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "hookabovecomb.case": {
+      "old_points": 15,
+      "new_points": 23,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "dotbelowcomb.case": {
+      "old_points": 12,
+      "new_points": 16,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "uni0326.case": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "tonos": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "tonos.case": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "dieresistonos": {
+      "old_points": 28,
+      "new_points": 36,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03060301": {
+      "old_points": 18,
+      "new_points": 26,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03060300": {
+      "old_points": 18,
+      "new_points": 26,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03060309": {
+      "old_points": 31,
+      "new_points": 39,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03060303": {
+      "old_points": 41,
+      "new_points": 49,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03020301": {
+      "old_points": 11,
+      "new_points": 33,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03020300": {
+      "old_points": 11,
+      "new_points": 33,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03020309": {
+      "old_points": 24,
+      "new_points": 46,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03020303": {
+      "old_points": 34,
+      "new_points": 56,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03060301.case": {
+      "old_points": 20,
+      "new_points": 28,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03060300.case": {
+      "old_points": 20,
+      "new_points": 28,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03060309.case": {
+      "old_points": 32,
+      "new_points": 40,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03020301.case": {
+      "old_points": 11,
+      "new_points": 33,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03020300.case": {
+      "old_points": 11,
+      "new_points": 33,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03020309.case": {
+      "old_points": 23,
+      "new_points": 45,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03020303.case": {
+      "old_points": 35,
+      "new_points": 49,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    }
+  },
+  "italic": {
+    "A": {
+      "old_points": 17,
+      "new_points": 37,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "Aogonek": {
+      "old_points": 34,
+      "new_points": 60,
+      "rounded_corners": 13,
+      "circular_dots": 0
+    },
+    "AE": {
+      "old_points": 20,
+      "new_points": 60,
+      "rounded_corners": 20,
+      "circular_dots": 0
+    },
+    "B": {
+      "old_points": 37,
+      "new_points": 49,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "Ccedilla": {
+      "old_points": 51,
+      "new_points": 59,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "D": {
+      "old_points": 22,
+      "new_points": 30,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "Eth": {
+      "old_points": 26,
+      "new_points": 42,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "Dcroat": {
+      "old_points": 26,
+      "new_points": 42,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "E": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "Eogonek": {
+      "old_points": 29,
+      "new_points": 59,
+      "rounded_corners": 15,
+      "circular_dots": 0
+    },
+    "F": {
+      "old_points": 10,
+      "new_points": 30,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "G": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "H": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "Hbar": {
+      "old_points": 16,
+      "new_points": 48,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "I": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "Iogonek": {
+      "old_points": 29,
+      "new_points": 59,
+      "rounded_corners": 15,
+      "circular_dots": 0
+    },
+    "J": {
+      "old_points": 19,
+      "new_points": 27,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "K": {
+      "old_points": 13,
+      "new_points": 39,
+      "rounded_corners": 13,
+      "circular_dots": 0
+    },
+    "L": {
+      "old_points": 6,
+      "new_points": 18,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "Lslash": {
+      "old_points": 10,
+      "new_points": 30,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "M": {
+      "old_points": 29,
+      "new_points": 49,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "N": {
+      "old_points": 18,
+      "new_points": 34,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "Eng": {
+      "old_points": 27,
+      "new_points": 43,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "O": {
+      "old_points": 32,
+      "new_points": 32,
+      "rounded_corners": 0,
+      "circular_dots": 0
+    },
+    "Ohorn": {
+      "old_points": 44,
+      "new_points": 52,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni01EA": {
+      "old_points": 51,
+      "new_points": 55,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "Oslash": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "OE": {
+      "old_points": 46,
+      "new_points": 70,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "P": {
+      "old_points": 22,
+      "new_points": 34,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "Thorn": {
+      "old_points": 23,
+      "new_points": 39,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "Q": {
+      "old_points": 39,
+      "new_points": 47,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "R": {
+      "old_points": 26,
+      "new_points": 46,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "Scedilla": {
+      "old_points": 61,
+      "new_points": 69,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni1E9E": {
+      "old_points": 34,
+      "new_points": 54,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni018F": {
+      "old_points": 36,
+      "new_points": 46,
+      "rounded_corners": 5,
+      "circular_dots": 0
+    },
+    "T": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "Tbar": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni0162": {
+      "old_points": 27,
+      "new_points": 51,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "U": {
+      "old_points": 19,
+      "new_points": 27,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "Uhorn": {
+      "old_points": 31,
+      "new_points": 47,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "Uogonek": {
+      "old_points": 39,
+      "new_points": 51,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "V": {
+      "old_points": 13,
+      "new_points": 25,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "W": {
+      "old_points": 37,
+      "new_points": 57,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "X": {
+      "old_points": 24,
+      "new_points": 44,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "Y": {
+      "old_points": 15,
+      "new_points": 31,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "Z": {
+      "old_points": 10,
+      "new_points": 30,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "a": {
+      "old_points": 37,
+      "new_points": 53,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "aogonek": {
+      "old_points": 53,
+      "new_points": 73,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "ae": {
+      "old_points": 74,
+      "new_points": 86,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "b": {
+      "old_points": 38,
+      "new_points": 54,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "ccedilla": {
+      "old_points": 49,
+      "new_points": 57,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "d": {
+      "old_points": 38,
+      "new_points": 54,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "eth": {
+      "old_points": 47,
+      "new_points": 67,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "dcaron": {
+      "old_points": 41,
+      "new_points": 65,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "dcroat": {
+      "old_points": 44,
+      "new_points": 68,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "e": {
+      "old_points": 37,
+      "new_points": 43,
+      "rounded_corners": 3,
+      "circular_dots": 0
+    },
+    "eogonek": {
+      "old_points": 55,
+      "new_points": 69,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "uni0259": {
+      "old_points": 36,
+      "new_points": 46,
+      "rounded_corners": 5,
+      "circular_dots": 0
+    },
+    "f": {
+      "old_points": 29,
+      "new_points": 53,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "g": {
+      "old_points": 46,
+      "new_points": 62,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "h": {
+      "old_points": 23,
+      "new_points": 39,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "dotlessi": {
+      "old_points": 10,
+      "new_points": 30,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "iogonek": {
+      "old_points": 39,
+      "new_points": 65,
+      "rounded_corners": 13,
+      "circular_dots": 0
+    },
+    "uni0237": {
+      "old_points": 15,
+      "new_points": 27,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "k": {
+      "old_points": 13,
+      "new_points": 39,
+      "rounded_corners": 13,
+      "circular_dots": 0
+    },
+    "l": {
+      "old_points": 14,
+      "new_points": 26,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "lslash": {
+      "old_points": 18,
+      "new_points": 38,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "m": {
+      "old_points": 40,
+      "new_points": 64,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "n": {
+      "old_points": 22,
+      "new_points": 38,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "eng": {
+      "old_points": 31,
+      "new_points": 47,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "o": {
+      "old_points": 32,
+      "new_points": 32,
+      "rounded_corners": 0,
+      "circular_dots": 0
+    },
+    "ohorn": {
+      "old_points": 44,
+      "new_points": 52,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni01EB": {
+      "old_points": 51,
+      "new_points": 55,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "oslash": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "oe": {
+      "old_points": 64,
+      "new_points": 72,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "p": {
+      "old_points": 38,
+      "new_points": 54,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "thorn": {
+      "old_points": 42,
+      "new_points": 66,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "q": {
+      "old_points": 38,
+      "new_points": 54,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "r": {
+      "old_points": 22,
+      "new_points": 38,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "scedilla": {
+      "old_points": 63,
+      "new_points": 71,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "germandbls": {
+      "old_points": 53,
+      "new_points": 65,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "longs": {
+      "old_points": 21,
+      "new_points": 29,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "t": {
+      "old_points": 19,
+      "new_points": 43,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "tbar": {
+      "old_points": 23,
+      "new_points": 55,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "tcaron": {
+      "old_points": 23,
+      "new_points": 55,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "uni0163": {
+      "old_points": 38,
+      "new_points": 70,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "u": {
+      "old_points": 19,
+      "new_points": 27,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uhorn": {
+      "old_points": 28,
+      "new_points": 38,
+      "rounded_corners": 5,
+      "circular_dots": 0
+    },
+    "uogonek": {
+      "old_points": 38,
+      "new_points": 50,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "v": {
+      "old_points": 13,
+      "new_points": 25,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "w": {
+      "old_points": 31,
+      "new_points": 51,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "x": {
+      "old_points": 24,
+      "new_points": 44,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "y": {
+      "old_points": 31,
+      "new_points": 47,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "z": {
+      "old_points": 10,
+      "new_points": 30,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "ordfeminine": {
+      "old_points": 42,
+      "new_points": 50,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0411": {
+      "old_points": 24,
+      "new_points": 40,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0413": {
+      "old_points": 6,
+      "new_points": 18,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni0490": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0414": {
+      "old_points": 24,
+      "new_points": 52,
+      "rounded_corners": 14,
+      "circular_dots": 0
+    },
+    "uni0416": {
+      "old_points": 22,
+      "new_points": 66,
+      "rounded_corners": 22,
+      "circular_dots": 0
+    },
+    "uni0417": {
+      "old_points": 47,
+      "new_points": 51,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "uni0418": {
+      "old_points": 18,
+      "new_points": 34,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni041B": {
+      "old_points": 17,
+      "new_points": 33,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni041F": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0423": {
+      "old_points": 14,
+      "new_points": 28,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "uni0424": {
+      "old_points": 42,
+      "new_points": 50,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0427": {
+      "old_points": 20,
+      "new_points": 32,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni0426": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni0428": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni0429": {
+      "old_points": 16,
+      "new_points": 48,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "uni040F": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni042C": {
+      "old_points": 22,
+      "new_points": 34,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni042A": {
+      "old_points": 24,
+      "new_points": 40,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni042B": {
+      "old_points": 26,
+      "new_points": 46,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni0409": {
+      "old_points": 35,
+      "new_points": 55,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni040A": {
+      "old_points": 30,
+      "new_points": 58,
+      "rounded_corners": 14,
+      "circular_dots": 0
+    },
+    "uni0404": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni042D": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni040B": {
+      "old_points": 25,
+      "new_points": 49,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni042E": {
+      "old_points": 36,
+      "new_points": 52,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni042F": {
+      "old_points": 26,
+      "new_points": 46,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni0402": {
+      "old_points": 34,
+      "new_points": 58,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni04E8": {
+      "old_points": 34,
+      "new_points": 42,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0431": {
+      "old_points": 41,
+      "new_points": 49,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0432": {
+      "old_points": 34,
+      "new_points": 46,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni0491": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0434": {
+      "old_points": 41,
+      "new_points": 49,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0436": {
+      "old_points": 22,
+      "new_points": 66,
+      "rounded_corners": 22,
+      "circular_dots": 0
+    },
+    "uni0437": {
+      "old_points": 51,
+      "new_points": 55,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "uni0438": {
+      "old_points": 22,
+      "new_points": 38,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni043A": {
+      "old_points": 13,
+      "new_points": 39,
+      "rounded_corners": 13,
+      "circular_dots": 0
+    },
+    "uni043B": {
+      "old_points": 17,
+      "new_points": 33,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni043C": {
+      "old_points": 28,
+      "new_points": 48,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni043D": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni043F": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0442": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0444": {
+      "old_points": 52,
+      "new_points": 60,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0447": {
+      "old_points": 20,
+      "new_points": 32,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni0446": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni0448": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni0449": {
+      "old_points": 16,
+      "new_points": 48,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "uni045F": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni044C": {
+      "old_points": 20,
+      "new_points": 32,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni044A": {
+      "old_points": 22,
+      "new_points": 38,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni044B": {
+      "old_points": 25,
+      "new_points": 45,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni0459": {
+      "old_points": 34,
+      "new_points": 54,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni045A": {
+      "old_points": 31,
+      "new_points": 59,
+      "rounded_corners": 14,
+      "circular_dots": 0
+    },
+    "uni0454": {
+      "old_points": 34,
+      "new_points": 42,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni044D": {
+      "old_points": 34,
+      "new_points": 42,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni045B": {
+      "old_points": 30,
+      "new_points": 58,
+      "rounded_corners": 14,
+      "circular_dots": 0
+    },
+    "uni044E": {
+      "old_points": 37,
+      "new_points": 53,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni044F": {
+      "old_points": 24,
+      "new_points": 44,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "uni0452": {
+      "old_points": 40,
+      "new_points": 72,
+      "rounded_corners": 16,
+      "circular_dots": 0
+    },
+    "uni04E9": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0394": {
+      "old_points": 13,
+      "new_points": 25,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "Theta": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "Lambda": {
+      "old_points": 15,
+      "new_points": 27,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "Xi": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "Sigma": {
+      "old_points": 15,
+      "new_points": 41,
+      "rounded_corners": 13,
+      "circular_dots": 0
+    },
+    "Psi": {
+      "old_points": 26,
+      "new_points": 42,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni03A9": {
+      "old_points": 42,
+      "new_points": 54,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni03CF": {
+      "old_points": 25,
+      "new_points": 59,
+      "rounded_corners": 17,
+      "circular_dots": 0
+    },
+    "beta": {
+      "old_points": 42,
+      "new_points": 54,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "gamma": {
+      "old_points": 19,
+      "new_points": 35,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "delta": {
+      "old_points": 42,
+      "new_points": 52,
+      "rounded_corners": 5,
+      "circular_dots": 0
+    },
+    "epsilon": {
+      "old_points": 48,
+      "new_points": 52,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "zeta": {
+      "old_points": 32,
+      "new_points": 44,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "eta": {
+      "old_points": 22,
+      "new_points": 38,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "theta": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "iota": {
+      "old_points": 14,
+      "new_points": 26,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "lambda": {
+      "old_points": 14,
+      "new_points": 28,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "uni03BC": {
+      "old_points": 26,
+      "new_points": 38,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "xi": {
+      "old_points": 44,
+      "new_points": 52,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "pi": {
+      "old_points": 20,
+      "new_points": 44,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "rho": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03C2": {
+      "old_points": 32,
+      "new_points": 36,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "sigma": {
+      "old_points": 38,
+      "new_points": 46,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "tau": {
+      "old_points": 15,
+      "new_points": 31,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "phi": {
+      "old_points": 30,
+      "new_points": 42,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "psi": {
+      "old_points": 24,
+      "new_points": 40,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "omega": {
+      "old_points": 46,
+      "new_points": 50,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "uni03D7": {
+      "old_points": 30,
+      "new_points": 52,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni2115": {
+      "old_points": 20,
+      "new_points": 44,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "zero": {
+      "old_points": 44,
+      "new_points": 48,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "one": {
+      "old_points": 11,
+      "new_points": 33,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "two": {
+      "old_points": 27,
+      "new_points": 37,
+      "rounded_corners": 5,
+      "circular_dots": 0
+    },
+    "three": {
+      "old_points": 32,
+      "new_points": 48,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "four": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "five": {
+      "old_points": 35,
+      "new_points": 49,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "six": {
+      "old_points": 34,
+      "new_points": 38,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "seven": {
+      "old_points": 9,
+      "new_points": 27,
+      "rounded_corners": 9,
+      "circular_dots": 0
+    },
+    "nine": {
+      "old_points": 34,
+      "new_points": 38,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "zero.zero": {
+      "old_points": 36,
+      "new_points": 44,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni00B9": {
+      "old_points": 11,
+      "new_points": 33,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni00B2": {
+      "old_points": 25,
+      "new_points": 35,
+      "rounded_corners": 5,
+      "circular_dots": 0
+    },
+    "uni00B3": {
+      "old_points": 28,
+      "new_points": 44,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni2074": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "uni2075": {
+      "old_points": 32,
+      "new_points": 44,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni2076": {
+      "old_points": 32,
+      "new_points": 40,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni2077": {
+      "old_points": 9,
+      "new_points": 27,
+      "rounded_corners": 9,
+      "circular_dots": 0
+    },
+    "uni2079": {
+      "old_points": 32,
+      "new_points": 40,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "onehalf": {
+      "old_points": 46,
+      "new_points": 82,
+      "rounded_corners": 18,
+      "circular_dots": 0
+    },
+    "onequarter": {
+      "old_points": 30,
+      "new_points": 82,
+      "rounded_corners": 26,
+      "circular_dots": 0
+    },
+    "threequarters": {
+      "old_points": 44,
+      "new_points": 92,
+      "rounded_corners": 24,
+      "circular_dots": 0
+    },
+    "period": {
+      "old_points": 12,
+      "new_points": 16,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "comma": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "colon": {
+      "old_points": 24,
+      "new_points": 32,
+      "rounded_corners": 0,
+      "circular_dots": 2
+    },
+    "semicolon": {
+      "old_points": 18,
+      "new_points": 28,
+      "rounded_corners": 4,
+      "circular_dots": 1
+    },
+    "ellipsis": {
+      "old_points": 42,
+      "new_points": 48,
+      "rounded_corners": 0,
+      "circular_dots": 3
+    },
+    "exclam": {
+      "old_points": 20,
+      "new_points": 30,
+      "rounded_corners": 4,
+      "circular_dots": 1
+    },
+    "question": {
+      "old_points": 34,
+      "new_points": 46,
+      "rounded_corners": 5,
+      "circular_dots": 1
+    },
+    "bullet": {
+      "old_points": 12,
+      "new_points": 16,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "asterisk": {
+      "old_points": 60,
+      "new_points": 80,
+      "rounded_corners": 10,
+      "circular_dots": 0
+    },
+    "numbersign": {
+      "old_points": 32,
+      "new_points": 96,
+      "rounded_corners": 32,
+      "circular_dots": 0
+    },
+    "slash": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "backslash": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "braceleft": {
+      "old_points": 40,
+      "new_points": 52,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "braceright": {
+      "old_points": 40,
+      "new_points": 52,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "bracketleft": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "bracketright": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "hyphen": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "endash": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "emdash": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "underscore": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "quotedblbase": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "quotedblleft": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "quotedblright": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "guillemotleft": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "guillemotright": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "guilsinglleft": {
+      "old_points": 6,
+      "new_points": 18,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "guilsinglright": {
+      "old_points": 6,
+      "new_points": 18,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "quotedbl": {
+      "old_points": 12,
+      "new_points": 28,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "quotesingle": {
+      "old_points": 6,
+      "new_points": 14,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "dollar": {
+      "old_points": 53,
+      "new_points": 67,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "florin": {
+      "old_points": 29,
+      "new_points": 53,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "plus": {
+      "old_points": 12,
+      "new_points": 36,
+      "rounded_corners": 12,
+      "circular_dots": 0
+    },
+    "equal": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "greater": {
+      "old_points": 13,
+      "new_points": 25,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "less": {
+      "old_points": 13,
+      "new_points": 25,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "asciitilde": {
+      "old_points": 30,
+      "new_points": 38,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "asciicircum": {
+      "old_points": 13,
+      "new_points": 25,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "uni00B5": {
+      "old_points": 26,
+      "new_points": 38,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "percent": {
+      "old_points": 58,
+      "new_points": 66,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "at": {
+      "old_points": 63,
+      "new_points": 79,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "ampersand": {
+      "old_points": 51,
+      "new_points": 63,
+      "rounded_corners": 6,
+      "circular_dots": 0
+    },
+    "bar": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni2113": {
+      "old_points": 42,
+      "new_points": 46,
+      "rounded_corners": 2,
+      "circular_dots": 0
+    },
+    "uni0374": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni02BC": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni02BA": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni02B9": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0308": {
+      "old_points": 24,
+      "new_points": 32,
+      "rounded_corners": 0,
+      "circular_dots": 2
+    },
+    "uni0307": {
+      "old_points": 12,
+      "new_points": 16,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "gravecomb": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "acutecomb": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni030B": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni030C.alt": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0302": {
+      "old_points": 7,
+      "new_points": 21,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "uni030C": {
+      "old_points": 7,
+      "new_points": 21,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "tildecomb": {
+      "old_points": 28,
+      "new_points": 36,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0304": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "hookabovecomb": {
+      "old_points": 17,
+      "new_points": 25,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni030F": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0312": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni031B": {
+      "old_points": 12,
+      "new_points": 20,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "dotbelowcomb": {
+      "old_points": 12,
+      "new_points": 16,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "uni0326": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0327": {
+      "old_points": 19,
+      "new_points": 27,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0328": {
+      "old_points": 17,
+      "new_points": 23,
+      "rounded_corners": 3,
+      "circular_dots": 0
+    },
+    "uni0336": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0338": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0307.case": {
+      "old_points": 12,
+      "new_points": 16,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "gravecomb.case": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "acutecomb.case": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni030B.case": {
+      "old_points": 8,
+      "new_points": 24,
+      "rounded_corners": 8,
+      "circular_dots": 0
+    },
+    "uni0302.case": {
+      "old_points": 7,
+      "new_points": 21,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "uni030C.case": {
+      "old_points": 7,
+      "new_points": 21,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    },
+    "tildecomb.case": {
+      "old_points": 28,
+      "new_points": 36,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni0304.case": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "hookabovecomb.case": {
+      "old_points": 17,
+      "new_points": 25,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "dotbelowcomb.case": {
+      "old_points": 12,
+      "new_points": 16,
+      "rounded_corners": 0,
+      "circular_dots": 1
+    },
+    "uni0326.case": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "tonos": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "tonos.case": {
+      "old_points": 4,
+      "new_points": 12,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "dieresistonos": {
+      "old_points": 28,
+      "new_points": 36,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03060301": {
+      "old_points": 19,
+      "new_points": 27,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03060300": {
+      "old_points": 19,
+      "new_points": 27,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03060309": {
+      "old_points": 31,
+      "new_points": 39,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03060303": {
+      "old_points": 42,
+      "new_points": 50,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03020301": {
+      "old_points": 11,
+      "new_points": 33,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03020300": {
+      "old_points": 11,
+      "new_points": 33,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03020309": {
+      "old_points": 22,
+      "new_points": 44,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03020303": {
+      "old_points": 33,
+      "new_points": 55,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03060301.case": {
+      "old_points": 20,
+      "new_points": 28,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03060300.case": {
+      "old_points": 20,
+      "new_points": 28,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03060309.case": {
+      "old_points": 33,
+      "new_points": 41,
+      "rounded_corners": 4,
+      "circular_dots": 0
+    },
+    "uni03020301.case": {
+      "old_points": 11,
+      "new_points": 33,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03020300.case": {
+      "old_points": 11,
+      "new_points": 33,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03020309.case": {
+      "old_points": 24,
+      "new_points": 46,
+      "rounded_corners": 11,
+      "circular_dots": 0
+    },
+    "uni03020303.case": {
+      "old_points": 34,
+      "new_points": 48,
+      "rounded_corners": 7,
+      "circular_dots": 0
+    }
+  }
+}

@@ -1,0 +1,761 @@
+{
+  "ttf": 38,
+  "woff2": 22,
+  "english": 102,
+  "vietnamese": 143,
+  "families": [
+    "Ant Sans",
+    "Ant Mono"
+  ],
+  "status": "PASS",
+  "fonts": [
+    {
+      "file": "fonts/ant-mono/static/AntMono-Bold.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        700
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-BoldItalic.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        700
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-ExtraBold.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        800
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-ExtraBoldItalic.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        800
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-ExtraLight.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        200
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-ExtraLightItalic.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        200
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-Italic.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        400
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-Light.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        300
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-LightItalic.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        300
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-Medium.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        500
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-MediumItalic.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        500
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-Regular.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        400
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-SemiBold.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        600
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-SemiBoldItalic.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        600
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-Thin.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        100
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/static/AntMono-ThinItalic.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        100
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/variable/AntMono-Italic-Variable.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-mono/variable/AntMono-Variable.ttf",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-Black.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        900
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-BlackItalic.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        900
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-Bold.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        700
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-BoldItalic.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        700
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-ExtraBlack.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        1000
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-ExtraBlackItalic.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        1000
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-ExtraBold.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        800
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-ExtraBoldItalic.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        800
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-ExtraLight.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        200
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-ExtraLightItalic.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        200
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-Italic.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        400
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-Light.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        300
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-LightItalic.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        300
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-Medium.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        500
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-MediumItalic.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        500
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-Regular.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        400
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-SemiBold.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        600
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-SemiBoldItalic.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        600
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-Thin.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        100
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "fonts/ant-sans/static/AntSans-ThinItalic.ttf",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        100
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-mono/AntMono-Italic-Variable.woff2",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-mono/AntMono-Variable.woff2",
+      "family": "Ant Mono",
+      "cmap": 976,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 167,
+      "weights_checked": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-Black.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        900
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-BlackItalic.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        900
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-Bold.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        700
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-BoldItalic.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        700
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-ExtraBlack.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        1000
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-ExtraBlackItalic.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        1000
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-ExtraBold.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        800
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-ExtraBoldItalic.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        800
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-ExtraLight.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        200
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-ExtraLightItalic.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        200
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-Italic.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        400
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-Light.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        300
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-LightItalic.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        300
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-Medium.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        500
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-MediumItalic.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        500
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-Regular.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        400
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-SemiBold.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        600
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-SemiBoldItalic.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        600
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-Thin.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        100
+      ],
+      "result": "PASS"
+    },
+    {
+      "file": "web/ant-sans/AntSans-ThinItalic.woff2",
+      "family": "Ant Sans",
+      "cmap": 495,
+      "english_test_codepoints": 102,
+      "vietnamese_test_codepoints": 143,
+      "terminal_codepoints": 0,
+      "weights_checked": [
+        100
+      ],
+      "result": "PASS"
+    }
+  ]
+}

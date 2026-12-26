@@ -1,0 +1,326 @@
+[
+  {
+    "case": "AntMono-Variable.ttf@100",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Variable.ttf@150",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Variable.ttf@200",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Variable.ttf@300",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Variable.ttf@400",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Variable.ttf@500",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Variable.ttf@600",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Variable.ttf@700",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Variable.ttf@750",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Variable.ttf@800",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Italic-Variable.ttf@100",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Italic-Variable.ttf@150",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Italic-Variable.ttf@200",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Italic-Variable.ttf@300",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Italic-Variable.ttf@400",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Italic-Variable.ttf@500",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Italic-Variable.ttf@600",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Italic-Variable.ttf@700",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Italic-Variable.ttf@750",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Italic-Variable.ttf@800",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Bold.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-BoldItalic.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-ExtraBold.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-ExtraBoldItalic.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-ExtraLight.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-ExtraLightItalic.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Italic.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Light.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-LightItalic.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Medium.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-MediumItalic.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Regular.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-SemiBold.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-SemiBoldItalic.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-Thin.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  },
+  {
+    "case": "AntMono-ThinItalic.ttf",
+    "coverage": 976,
+    "vietnamese": 143,
+    "terminal_glyphs_preserved": 167,
+    "advance_metrics": "exactly upstream",
+    "GSUB_features": "preserved",
+    "NFC_NFD_raster_differences": []
+  }
+]

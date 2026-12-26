@@ -1,0 +1,32 @@
+name: Fontspector (Google Fonts audit)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  google-fonts-profile:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - family: Ant-Sans
+            path: fonts/ant-sans/static
+          - family: Ant-Mono-variable
+            path: fonts/ant-mono/variable
+          - family: Ant-Mono-static
+            path: fonts/ant-mono/static
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install fontspector
+        uses: fonttools/setup-fontspector@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: mkdir -p qa/fontspector
+      - name: Run Google Fonts profile
+        run: fontspector -p googlefonts -l warn --ghmarkdown qa/fontspector/${{ matrix.family }}.md ${{ matrix.path }}/*.ttf
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fontspector-${{ matrix.family }}
+          path: qa/fontspector/

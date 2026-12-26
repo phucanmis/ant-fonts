@@ -1,0 +1,8 @@
+/* SAPVN4ALL TYPOGRAPHY — Ant Sans + Ant Mono */
+@import url("./fonts.css");
+
+:root {
+  --sapvn-font-ui: "Ant Sans", "Segoe UI", Arial, sans-serif;
+  --sapvn-font-heading: "Ant Sans", "Segoe UI", Arial, sans-serif;
+  --sapvn-font-code: "Ant Mono", "JetBrains Mono", Consolas, monospace;
+}

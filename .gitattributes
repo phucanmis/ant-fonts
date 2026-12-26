@@ -1,0 +1,2 @@
+# Release assets are checksummed: never convert line endings on checkout.
+* -text

@@ -1,0 +1,198 @@
+[
+  {
+    "font": "fonts/AntSans/AntSans-Black.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-BlackItalic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-Bold.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-BoldItalic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-ExtraBlack.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-ExtraBlackItalic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-ExtraBold.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-ExtraBoldItalic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-ExtraLight.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-ExtraLightItalic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-Italic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-Light.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-LightItalic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-Medium.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-MediumItalic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-Regular.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-SemiBold.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-SemiBoldItalic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-Thin.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSans/AntSans-ThinItalic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": null
+  },
+  {
+    "font": "fonts/AntSansMono/AntSansMono-Bold.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": "pass"
+  },
+  {
+    "font": "fonts/AntSansMono/AntSansMono-BoldItalic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": "pass"
+  },
+  {
+    "font": "fonts/AntSansMono/AntSansMono-Italic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": "pass"
+  },
+  {
+    "font": "fonts/AntSansMono/AntSansMono-Medium.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": "pass"
+  },
+  {
+    "font": "fonts/AntSansMono/AntSansMono-MediumItalic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": "pass"
+  },
+  {
+    "font": "fonts/AntSansMono/AntSansMono-Regular.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": "pass"
+  },
+  {
+    "font": "fonts/AntSansMono/AntSansMono-SemiBold.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": "pass"
+  },
+  {
+    "font": "fonts/AntSansMono/AntSansMono-SemiBoldItalic.ttf",
+    "coverage": "143/143",
+    "NFC_NFD_render_mismatches": [],
+    "woff2_roundtrip": "pass",
+    "mono_fixed_cell": "pass"
+  }
+]

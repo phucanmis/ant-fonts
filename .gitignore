@@ -1,0 +1,11 @@
+.build/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+node_modules/
+playwright-report/
+test-results/
+qa/browser/
+qa/fontspector/

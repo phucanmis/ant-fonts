@@ -1,0 +1,23 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ant Fonts | Ant Sans + Ant Mono</title><link rel="stylesheet" href="sapvn4all.css"><style>
+*{box-sizing:border-box}body{margin:0;color:#1d2c25;background:#f6f8f5;font:400 16px/1.6 var(--sapvn-font-ui)}main{max-width:1120px;margin:auto;padding:48px 24px}header{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;flex-wrap:wrap}h1{font-size:clamp(42px,7vw,74px);line-height:1.15;letter-spacing:-.05em;font-weight:600;margin:0}h2{margin:0 0 12px;line-height:1.3;font-size:26px;font-weight:600}.sub{color:#566a5c;margin-top:8px}section{padding:28px 0;border-top:1px solid #d3ded5}a{color:#285c40}label{font-size:14px;display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}select,input{font:inherit;color:inherit}select{padding:6px 11px;border-radius:6px;background:white;border:1px solid #bccdbf}.controls{display:flex;gap:18px;flex-wrap:wrap;margin:12px 0 18px}textarea{display:block;width:100%;font-family:var(--sapvn-font-ui);font-size:27px;line-height:1.55;min-height:170px;border:1px solid #c3d1c5;border-radius:12px;background:#fff;padding:18px;color:inherit;resize:vertical}.type{font-size:32px;color:#243b2c;line-height:1.55;margin:0}.terminal{border-radius:12px;padding:22px;background:#16241d;color:#e0efe5;font:400 17px/1.65 var(--sapvn-font-code);white-space:pre-wrap;overflow-wrap:anywhere;margin:0}.green{color:#92dbae}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:720px){.grid{grid-template-columns:1fr}.terminal{font-size:13px}}pre{font-family:var(--sapvn-font-code);white-space:pre-wrap;overflow-wrap:anywhere;color:#285841}
+</style></head><body><main><header><div><h1>Ant Fonts</h1><p class="sub">Ant Sans &amp; Ant Mono — fonts for interfaces and developers</p></div><nav><a href="licenses/Ant-Sans-OFL.txt">Ant Sans license</a> · <a href="licenses/Ant-Mono-OFL.txt">Ant Mono license</a></nav></header>
+<section class="grid"><div><h2>Ant Sans</h2><p class="type" style="font-weight:500">Tiếng Việt rõ ràng.<br>Simple, consistent UI.<br>Ăă Ââ Êê Ôô Ơơ Ưư Đđ</p></div><div><h2>Ant Mono</h2><p class="type" style="font-family:var(--sapvn-font-code);font-size:27px">I l 1 | O 0 o<br>Hi, developer!<br>Ấ ầ ễ ỡ ự Ỉ Ữ ₫</p></div></section>
+<section><h2>Try the fonts</h2><div class="controls"><label>Family <select id="family"><option>Ant Sans</option><option>Ant Mono</option></select></label><label>Weight <select id="weight"></select></label><label>Size <input type="range" id="size" min="12" max="60" value="27"><output id="value">27</output>px</label><label><input type="checkbox" id="italic">Italic</label></div><textarea id="tester">Cộng hòa xã hội chủ nghĩa Việt Nam — The quick brown fox jumps over the lazy dog.
+Ấ Ầ Ẩ Ẫ Ậ Ắ Ằ Ẳ Ẵ Ặ Ớ Ờ Ở Ỡ Ợ
+Giá: 1.234.567 ₫ | 0123456789</textarea></section>
+<section><h2>Terminal</h2><pre class="terminal"><span class="green">miller@green-desktop:~$</span> ssh ant-server
+Kết nối thành công. Ổ đĩa: 72%.
+
+const user = { id: 0x01, active: true };
+if (a !== b &amp;&amp; x &gt;= 0) { return a =&gt; a + 1; }
+
+┌──────────────────────────┐
+│ CPU  ██████░░░░  60%     │
+│ RAM  ████░░░░░░  40%     │
+└──────────────────────────┘</pre></section>
+<section><h2>Use the fonts</h2><p>Import the pinned CDN stylesheet after publication, or copy the included font files and CSS to your own server.</p><pre>@import url("./sapvn4all.css");
+
+body { font-family: var(--sapvn-font-ui); }
+code, pre { font-family: var(--sapvn-font-code); }</pre></section></main><script>
+const $=id=>document.getElementById(id);function options(){let max=$('family').value==='Ant Sans'?1000:800;let w=Number($('weight').value)||400;$('weight').replaceChildren(...Array.from({length:max/100},(_,i)=>new Option((i+1)*100,(i+1)*100)));$('weight').value=Math.min(w,max);apply()}function apply(){const t=$('tester');t.style.fontFamily='"'+$('family').value+'"';t.style.fontWeight=$('weight').value;t.style.fontSize=$('size').value+'px';t.style.fontStyle=$('italic').checked?'italic':'normal';$('value').value=$('size').value}$('family').onchange=options;['weight','size','italic'].forEach(i=>$(i).oninput=apply);options();
+</script></body></html>
