@@ -7,11 +7,11 @@ VI=set(range(0x1EA0,0x1EFA))|set(map(ord,'ĂăÂâĐđÊêÔôƠơƯưÁáÀàÃ
 result=[]
 for p in sorted((ROOT/'fonts').glob('*/*.ttf')):
  f=TTFont(p); cmap=f.getBestCmap();assert VI<=set(cmap)
- assert f['name'].getDebugName(16) in ['Ant Sans','Ant Sans Mono']
+ assert f['name'].getBestFamilyName() in ['Ant Sans','Ant Sans Mono']
  assert 'fvar' not in f
  w=TTFont(ROOT/'web'/(p.stem+'.woff2'))
  assert w.getBestCmap()==cmap
- assert w['name'].getDebugName(16)==f['name'].getDebugName(16)
+ assert w['name'].getBestFamilyName()==f['name'].getBestFamilyName()
  pil=ImageFont.truetype(str(p),48)
  mismatch=[]
  for cp in sorted(VI):

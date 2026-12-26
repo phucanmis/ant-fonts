@@ -31,24 +31,24 @@ Use your authenticated account. Never include PATs, SSH keys or credentials in t
     git status
     git add .
     git diff --cached --stat
-    git commit -m "Release Ant Fonts v1.0.0 with web assets and QA"
+    git commit -m "Release Ant Fonts v1.1.0 with web assets and QA"
     git push origin main
 
 Check the Font QA GitHub Actions runs, fix any validated release-blocking defects and wait for green. Then create an immutable tag:
 
-    git tag -a v1.0.0 -m "Ant Fonts v1.0.0"
-    git push origin v1.0.0
+    git tag -a v1.1.0 -m "Ant Fonts v1.1.0"
+    git push origin v1.1.0
 
-If v1.0.0 already exists, inspect it. Do not overwrite a published tag. Use a new version for changed assets. A GitHub release can optionally add an installable TTF ZIP and licenses.
+If v1.1.0 already exists, inspect it. Do not overwrite a published tag. Use a new version for changed assets. A GitHub release can optionally add an installable TTF ZIP and licenses.
 
 ## 4. CDN URL
 
 Expected after the tag is published:
 
-- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.0.0/fonts.css
-- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.0.0/sapvn4all.css
-- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.0.0/web/ant-sans/AntSans-Regular.woff2
-- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.0.0/web/ant-mono/AntMono-Variable.woff2
+- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/fonts.css
+- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/sapvn4all.css
+- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/web/ant-sans/AntSans-Regular.woff2
+- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/web/ant-mono/AntMono-Variable.woff2
 
 Check HTTP 200, actual stylesheet content, WOFF2 signature, content type and CORS. Check all CSS relative URLs. Verify real browser loading of a page referencing CDN CSS; HTTP 200 alone is insufficient. Wait for CDN propagation if needed. If blocked within a network, use an alternate host or self-host; with fallback CSS text remains readable. No CDN guarantees worldwide connectivity.
 
@@ -56,7 +56,7 @@ Check HTTP 200, actual stylesheet content, WOFF2 signature, content type and COR
 
 Replace old Google Fonts import with:
 
-    @import url('https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.0.0/sapvn4all.css');
+    @import url('https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/sapvn4all.css');
 
 The file defines --sapvn-font-ui, --sapvn-font-heading and --sapvn-font-code. Put @import before normal CSS rules. For HTML, a link element is usually more efficient. Offline apps can use the same local assets.
 

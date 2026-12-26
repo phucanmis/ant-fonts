@@ -15,8 +15,26 @@ def glyph_shape(font,s):
     buf=hb.Buffer();buf.add_str(s);buf.guess_segment_properties();hb.shape(font,buf)
     return [(i.codepoint,p.x_advance,p.y_advance,p.x_offset,p.y_offset) for i,p in zip(buf.glyph_infos,buf.glyph_positions)]
 def name_id2(f):return f['name'].getDebugName(2)
+# Base plus marks that must be positioned by GPOS and must not keep a soft dot.
+ATTACH=['J\u0301','j\u0301','J\u0303','j\u0303','M\u0303','m\u0303','J\u0307\u0303','j\u0307\u0303','i\u0323\u0301','i\u0323\u0300','i\u0323\u0303','\u012f\u0309','j\u0309','m\u0323','x\u0309','\u25cc\u0301','\u25cc\u0323','\u25cc\u0309']
+def check_sans(p,f,font):
+    """Regression checks for the Fontspector findings fixed in Ant Sans 1.100."""
+    names=f['name'].names;os2=f['OS/2'];w=os2.usWeightClass
+    assert all(r.platformID==3 for r in names),(p,'Macintosh name records')
+    assert (f['name'].getDebugName(16) is None)==(w in (400,700)),(p,'redundant or missing name ID 16')
+    assert os2.fsSelection&(1<<8),(p,'WWS bit')
+    widths=[a for a,_ in f['hmtx'].metrics.values() if a]
+    assert abs(os2.xAvgCharWidth-sum(widths)/len(widths))<=1,(p,'xAvgCharWidth')
+    assert [a.AxisTag for a in f['STAT'].table.DesignAxisRecord.Axis]==['wght','ital'],(p,'STAT axes')
+    assert [v.Value for v in f['STAT'].table.AxisValueArray.AxisValue]==[w,int(bool(os2.fsSelection&1))],(p,'STAT values')
+    assert set(f['meta'].data)=={'dlng','slng'},(p,'meta')
+    order=f.getGlyphOrder()
+    for s in ATTACH:
+        shaped=glyph_shape(font,s)
+        assert not {order[g[0]] for g in shaped}&{'i','j','iogonek','uni1ECB','.notdef'},(p,ascii(s),'dot kept or glyph missing')
+        assert len(shaped)>1 and all(g[3] or g[4] for g in shaped[1:]),(p,ascii(s),'mark not attached')
 def inspect(p):
-    f=TTFont(p);name=f['name'].getDebugName(16);mono=name=='Ant Mono'
+    f=TTFont(p);name=f['name'].getBestFamilyName();mono=name=='Ant Mono'
     assert name in ('Ant Sans','Ant Mono'), (p,name)
     cmap=f.getBestCmap()
     missing=(VI|EN|(TERM if mono else set()))-set(cmap)
@@ -34,6 +52,7 @@ def inspect(p):
         gl=f['glyf']
         nested=[g for g in f.getGlyphOrder() if gl[g].isComposite() and any(gl[c.glyphName].isComposite() for c in gl[g].components)]
         assert not nested,(p,'nested composites',nested)
+        check_sans(p,f,font)
     for w in weights:
         if 'fvar' in f:font.set_variations({'wght':float(w)})
         # Ignore cluster offsets: they naturally differ between NFC and NFD.
@@ -59,7 +78,7 @@ def main():
         a_font=fonts[(p.stem,'.ttf')];b_font=fonts[(p.stem,'.woff2')]
         assert a_font.getBestCmap()==b_font.getBestCmap()
         assert a_font['hmtx'].metrics==b_font['hmtx'].metrics
-        assert a_font['name'].getDebugName(16)==b_font['name'].getDebugName(16)
+        assert a_font['name'].getBestFamilyName()==b_font['name'].getBestFamilyName()
     css=(ROOT/'fonts.css').read_text();paths=re.findall(r'url\("\./([^"]+)"\)',css)
     assert len(paths)==22 and len(set(paths))==22 and all((ROOT/p).exists() for p in paths)
     assert {str(p.relative_to(ROOT)).replace('\\','/') for p in woff}==set(paths)

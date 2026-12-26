@@ -2,3 +2,4 @@ fonttools==4.61.1
 brotli
 uharfbuzz
 Pillow
+skia-pathops

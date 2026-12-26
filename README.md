@@ -9,9 +9,9 @@ The deprecated Ant Sans Mono is not included in the current distribution. The or
 
 ## Embed on a website
 
-After publishing the public repository phucanmis/ant-fonts and creating the immutable v1.0.0 tag, validate the CDN and import:
+After publishing the public repository phucanmis/ant-fonts and creating the immutable v1.1.0 tag, validate the CDN and import:
 
-    @import url("https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.0.0/sapvn4all.css");
+    @import url("https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/sapvn4all.css");
 
     body { font-family: var(--sapvn-font-ui); }
     h1, h2, h3 { font-family: var(--sapvn-font-heading); }
@@ -19,7 +19,7 @@ After publishing the public repository phucanmis/ant-fonts and creating the immu
 
 Or use an HTML link to fonts.css for general-purpose usage:
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.0.0/fonts.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/fonts.css">
 
 These are **expected URLs only until the repository/tag and CDN are verified live**. Keep the URLs version-pinned. Updating requires a new release tag; never move a published tag.
 
@@ -54,7 +54,7 @@ GitHub Actions runs font coverage/shaping/integrity and browser QA. A separate m
 
 ## Build and versioning
 
-Run python scripts/build_all.py to rebuild into ignored .build directories and execute the original project QA without modifying committed binaries. Inspect outputs. Only after review, run python scripts/build_all.py --refresh to refresh distribution files, regenerate CSS/checksums and run release QA. A clean rebuild was executed for v1.0.0; see qa/LOCAL-VALIDATION.md.
+Run python scripts/build_all.py to rebuild into ignored .build directories and execute the original project QA without modifying committed binaries. Inspect outputs. Only after review, run python scripts/build_all.py --refresh to refresh distribution files, regenerate CSS/checksums and run release QA. A clean rebuild was executed for v1.1.0; see qa/LOCAL-VALIDATION.md.
 
 ## License
 

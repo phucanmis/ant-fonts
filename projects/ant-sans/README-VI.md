@@ -1,4 +1,4 @@
-# Ant Sans 1.0.0
+# Ant Sans 1.1.0
 
 Bộ font mã nguồn mở phát triển từ DM Sans 4.004, bổ sung bộ ký tự tiếng Việt với dấu thanh, dấu mũ, dấu râu, Đ/đ và ký hiệu đồng ₫.
 

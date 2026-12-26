@@ -10,7 +10,7 @@ Host: Windows 11 Pro, Python 3.15, FontTools 4.61.1, Fontspector 1.9.3, Playwrig
 - WOFF2 and TTF agree on cmap, advances and names; every CSS URL resolves; checksums match qa/sha256.json.
 - No Vietnamese precomposed letter (U+1EA0–1EF9) exceeds the declared ascent/descent.
 - Browser QA on Windows: Chromium 161, Firefox 162 and WebKit 27.2 (Playwright builds) each load all 22 WOFF2 files and all 36 weight/style combinations. Text stays visible with WOFF2 blocked.
-- Clean rebuild from source reproduced the original package's fonts (GSUB/GPOS byte packing differs, content is identical).
+- Clean rebuild from source: Ant Mono is identical apart from the build timestamp, so its original binaries are kept. Ant Sans was rebuilt for v1.1.0.
 
 ## Defects fixed before first publication
 
@@ -22,23 +22,26 @@ Host: Windows 11 Pro, Python 3.15, FontTools 4.61.1, Fontspector 1.9.3, Playwrig
 | Self-overlapping hook without an overlap flag | U+0309 in Ant Sans | Flag set |
 | Line-ending conversion on Windows checkouts broke checksum verification | Repository | .gitattributes added |
 
-Comparison with the unfixed fonts: glyph order, cmap and advances are unchanged; the largest outline difference is under 0.5 of 1000 units (component offset rounding).
+These fixes are commit c1284f8. Comparison with the unfixed fonts: glyph order, cmap and advances are unchanged; the largest outline difference is under 0.5 of 1000 units (component offset rounding).
 
 ## Fontspector, googlefonts profile (not a pass)
 
 | Group | FAIL before | FAIL after |
 | --- | --- | --- |
-| Ant Sans static | 58 | 30 |
+| Ant Sans static | 58 | 4 |
 | Ant Mono static | 75 | 69 |
 | Ant Mono variable | 14 | 12 |
 
 Remaining FAILs, none affecting Vietnamese or English:
 
-- Google Fonts conventions: file, directory and name-table conventions, and Ant Sans weight 1000 ("ExtraBlack").
-- Language coverage: Dutch accented ij in Ant Sans; several Cyrillic languages in Ant Mono. Upstream also fails this check.
+- Ant Sans: only the ExtraBlack style name and its weight 1000, kept on purpose.
+- Ant Mono: Google Fonts file, directory and name-table conventions.
+- Language coverage: several Cyrillic languages in Ant Mono. Upstream also fails this check.
 - Inherited from JetBrains Mono: marks not attached to the dotted circle, 11 nested composites in Greek, Catalan and similar glyphs, and mirrored symbol components in the variable fonts.
 
-WARNs remain for unregistered vendor ID, outline details, missing meta table, and three double-width arrows in Ant Mono.
+WARNs remain for unregistered vendor ID and outline details in both families, and for the missing meta table and three double-width arrows in Ant Mono.
+
+Ant Sans passes the OpenType and Universal profiles with 0 FAIL and 0 WARN. Details: [FONTSPECTOR-COMPARISON.md](FONTSPECTOR-COMPARISON.md).
 
 ## Not tested
 

@@ -10,6 +10,12 @@ from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.ttLib.tables import otTables
 from fontTools.otlLib.builder import buildLookup, buildLigatureSubstSubtable
 from fontTools.misc.roundTools import otRound
+from fontTools.otlLib.builder import buildStatTable
+from fontTools.pens.areaPen import AreaPen
+from fontTools.pens.reverseContourPen import ReverseContourPen
+from fontTools.ttLib import newTable
+import math, pathops
+VERSION='1.100'
 
 WEIGHTS={100:'Thin',200:'ExtraLight',300:'Light',400:'Regular',500:'Medium',600:'SemiBold',700:'Bold',800:'ExtraBold',900:'Black',1000:'ExtraBlack'}
 MARKS={0x300:'gravecomb',0x301:'acutecomb',0x302:'uni0302',0x303:'tildecomb',0x306:'uni0306',0x309:'uni0309',0x31b:'uni031B',0x323:'uni0323'}
@@ -36,15 +42,23 @@ def comp(f,n,parts,aw,cp=None):
     return save_glyph(f,n,g,aw,cp)
 def rect(p,x0,y0,x1,y1):
     p.moveTo((x0,y0));p.lineTo((x0,y1));p.lineTo((x1,y1));p.lineTo((x1,y0));p.closePath()
+def glyph_path(glyphs,n):
+    path=pathops.Path();glyphs[n].draw(path.getPen(glyphSet=glyphs));return path
 def markshape(f,w,italic):
     dotw=bounds(f,'dotaccent')[2]-bounds(f,'dotaccent')[0]
     t=round(20+(w-100)*0.090) # hook stroke, consistent with accent weight
     W=round(138+(w-100)*0.055); H=round(144+(w-100)*0.048)
     p=TTGlyphPen(None); q=TransformPen(p,(1,0,0.138 if italic else 0,1,0,0))
+    # Inner edge: in heavy weights the stroke is thicker than the bowl, so clamp
+    # it to the stroke instead of letting the curve run back over itself.
+    top=H-t;side=min(H*.65,top);inner=W-t;crown=min(W*.48,inner)
     # open hook, drawn with a curved shoulder and descending terminal
-    q.moveTo((0,H-t*0.78));q.qCurveTo((3,H),(W*.5,H));q.qCurveTo((W,H),(W,H*.63));q.qCurveTo((W,H*.40),(W*.5+t*.22,H*.24));q.lineTo((W*.5+t*.22,0));q.lineTo((W*.5-t*.67,0));q.lineTo((W*.5-t*.67,H*.36));q.qCurveTo((W-t,H*.52),(W-t,H*.65));q.qCurveTo((W-t,H-t),(W*.48,H-t));q.qCurveTo((t*.85,H-t),(t*.82,H-t*1.02));q.closePath()
-    hook=p.glyph();hook.flags[0]|=0x40 # OVERLAP_SIMPLE
-    save_glyph(f,'uni0309',hook,0,0x309)
+    q.moveTo((0,H-t*0.78));q.qCurveTo((3,H),(W*.5,H));q.qCurveTo((W,H),(W,H*.63));q.qCurveTo((W,H*.40),(W*.5+t*.22,H*.24));q.lineTo((W*.5+t*.22,0));q.lineTo((W*.5-t*.67,0));q.lineTo((W*.5-t*.67,H*.36));q.qCurveTo((inner,min(H*.52,side)),(inner,side))
+    if side<top:q.qCurveTo((inner,top),(crown,top))
+    elif inner-crown>1:q.lineTo((crown,top))
+    if crown<inner:q.qCurveTo((t*.85,top),(t*.82,H-t*1.02))
+    q.closePath()
+    save_glyph(f,'uni0309',p.glyph(),0,0x309)
     # Below-dot from original dot accent, normalized to zero origin.
     x,y,xx,yy=bounds(f,'dotaccent')
     comp(f,'uni0323',[('dotaccent',-x,-y,1,1)],0,0x323)
@@ -152,7 +166,14 @@ def add_vietnamese(f,w,italic):
         for r in table.FeatureList.FeatureRecord:
             if r.FeatureTag=='ccmp':
                 r.Feature.LookupListIndex.insert(0,idx);r.Feature.LookupCount+=1
-    # Class kerning inheritance for the new precomposed letters.
+    inherit_kerning(f,generated)
+    # Register new combining marks with GDEF (if present).
+    if 'GDEF' in f and f['GDEF'].table.GlyphClassDef:
+        for code in MARKS:
+            f['GDEF'].table.GlyphClassDef.classDefs[cmap[code]]=3
+
+def inherit_kerning(f,generated):
+    """Class kerning inheritance for new glyphs: {new glyph: base glyph}."""
     for lookup in f['GPOS'].table.LookupList.Lookup:
         if lookup.LookupType!=2:continue
         for sub in lookup.SubTable:
@@ -165,10 +186,173 @@ def add_vietnamese(f,w,italic):
                         if base in c1:c1[name]=c1[base]
                     if base in c2:c2[name]=c2[base]
                 sub.Coverage.glyphs=sorted(coverage,key=f.getGlyphID)
-    # Register new combining marks with GDEF (if present).
-    if 'GDEF' in f and f['GDEF'].table.GlyphClassDef:
-        for code in MARKS:
-            f['GDEF'].table.GlyphClassDef.classDefs[cmap[code]]=3
+
+def subtables(lookup):
+    return [getattr(s,'ExtSubTable',s) for s in lookup.SubTable]
+def anchor(x,y):
+    a=otTables.Anchor();a.Format=1;a.XCoordinate=otRound(x);a.YCoordinate=otRound(y);return a
+def store(f,coverage,array,field,records):
+    """Write {glyph: record} back to a Coverage and its parallel record array."""
+    order=sorted(records,key=f.getGlyphID)
+    coverage.glyphs=order;setattr(array,field,[records[n] for n in order]);setattr(array,field[:-6]+'Count',len(order))
+SLANT=math.tan(math.radians(10)) # slope used by the upstream italic anchors
+
+def add_symbols(f,w):
+    """Dotted circle (carrier for isolated marks) and invisible separators."""
+    p=TTGlyphPen(None);r=18+w*.018;k=r*math.tan(math.pi/8)
+    for i in range(12):
+        x=300+225*math.cos(i*math.pi/6);y=263+225*math.sin(i*math.pi/6)
+        q=TransformPen(p,(1,0,0,1,x,y));q.moveTo((r,0))
+        q.qCurveTo((r,-k),(k,-r),(0,-r));q.qCurveTo((-k,-r),(-r,-k),(-r,0))
+        q.qCurveTo((-r,k),(-k,r),(0,r));q.qCurveTo((k,r),(r,k),(r,0));q.closePath()
+    save_glyph(f,'uni25CC',p.glyph(),600,0x25CC)
+    for cp in (0x2028,0x2029):save_glyph(f,'uni%04X'%cp,TTGlyphPen(None).glyph(),0,cp)
+
+def add_mark_positioning(f,w,italic):
+    """Extend the upstream mark/mkmk anchors to every basic letter, the
+    Vietnamese marks and the dotted circle. Existing anchors are untouched."""
+    gpos=f['GPOS'].table;cmap=f.getBestCmap()
+    slant=SLANT if italic else 0
+    def spot(n,y):return anchor(f['hmtx'][n][0]/2+slant*(y-260),y)
+    base=next(s for l in gpos.LookupList.Lookup for s in subtables(l) if s.LookupType==4)
+    marks=dict(zip(base.MarkCoverage.glyphs,base.MarkArray.MarkRecord))
+    bases=dict(zip(base.BaseCoverage.glyphs,base.BaseArray.BaseRecord))
+    TOP=marks['acutecomb'].Class;BELOW=marks['uni0326'].Class
+    x0,y0,x1,y1=bounds(f,'uni0309');hook=otTables.MarkRecord();hook.Class=TOP;hook.MarkAnchor=anchor((x0+x1)/2,-57)
+    x0,y0,x1,y1=bounds(f,'uni0323');dot=otTables.MarkRecord();dot.Class=BELOW;dot.MarkAnchor=anchor((x0+x1)/2,y1+62)
+    marks['uni0309']=hook;marks['uni0323']=dot
+    def record(n):
+        if n not in bases:
+            bases[n]=otTables.BaseRecord();bases[n].BaseAnchor=[None]*base.ClassCount
+        return bases[n].BaseAnchor
+    def give(n,cls,a):
+        rec=record(n)
+        if rec[cls] is None:rec[cls]=a
+    ascender=bounds(f,'l')[3];xheight=marks['acutecomb'].MarkAnchor.YCoordinate
+    jdot=bounds(f,'dotaccent');jx=bounds(f,'j')[2]-(jdot[2]-jdot[0])/2-slant*(jdot[1]+jdot[3]-2*xheight)/2
+    give('uni0237',TOP,anchor(jx,xheight))
+    give('b',TOP,copy.deepcopy(bases['h'].BaseAnchor[TOP]))
+    for c in 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz':
+        n=cmap[ord(c)]
+        top=700 if c.isupper() else ascender if c in 'fk' else bounds(f,'t')[3] if c=='t' else xheight
+        if c not in 'ij':give(n,TOP,spot(n,top)) # i and j lose their dot in ccmp first
+        low=bounds(f,n)[1];give(n,BELOW,spot(n,low if low<-60 and c!='y' else 0))
+    give('dotlessi',BELOW,spot('dotlessi',0));give('uni0237',BELOW,anchor(jx-slant*(xheight+220),bounds(f,'uni0237')[1]))
+    give('uni25CC',TOP,spot('uni25CC',xheight));give('uni25CC',BELOW,spot('uni25CC',0))
+    # Letters with a dot below or a horn still accept a mark above.
+    for cp in VI:
+        d=ud.normalize('NFD',chr(cp))
+        if len(d)==2 and ord(d[1]) in (0x323,0x31b) and d[0] not in 'i':
+            a=bases[cmap[ord(d[0])]].BaseAnchor[TOP]
+            give(cmap[cp],TOP,copy.deepcopy(a))
+    store(f,base.MarkCoverage,base.MarkArray,'MarkRecord',marks)
+    store(f,base.BaseCoverage,base.BaseArray,'BaseRecord',bases)
+    # Stacked marks: top of the lower mark carries the next one.
+    for lookup in gpos.LookupList.Lookup:
+        for s in subtables(lookup):
+            if s.LookupType!=6 or 'acutecomb' not in s.Mark1Coverage.glyphs:continue
+            m1=dict(zip(s.Mark1Coverage.glyphs,s.Mark1Array.MarkRecord))
+            m2=dict(zip(s.Mark2Coverage.glyphs,s.Mark2Array.Mark2Record))
+            cls=m1['acutecomb'].Class
+            m1['uni0309']=copy.deepcopy(hook);m1['uni0309'].Class=cls
+            for n,rec in m1.items():
+                if n in m2:continue
+                top=bounds(f,n)[3];a=rec.MarkAnchor
+                m2[n]=otTables.Mark2Record();m2[n].Mark2Anchor=[None]*s.ClassCount
+                m2[n].Mark2Anchor[cls]=anchor(a.XCoordinate+slant*(top-a.YCoordinate),top)
+            store(f,s.Mark1Coverage,s.Mark1Array,'MarkRecord',m1)
+            store(f,s.Mark2Coverage,s.Mark2Array,'Mark2Record',m2)
+            if lookup.LookupFlag&0x10:
+                cov=f['GDEF'].table.MarkGlyphSetsDef.Coverage[lookup.MarkFilteringSet]
+                cov.glyphs=sorted(set(cov.glyphs)|set(m1),key=f.getGlyphID)
+
+def add_soft_dotted(f):
+    """Remove the dot of i-dotbelow, i-ogonek and j before every top mark."""
+    lookups=f['GSUB'].table.LookupList.Lookup
+    for lookup in lookups:
+        for s in subtables(lookup):
+            if s.LookupType!=6 or s.Format!=2 or 'iogonek' not in s.Coverage.glyphs:continue
+            decompose=s.InputClassDef.classDefs['iogonek']
+            s.InputClassDef.classDefs['uni1ECB']=decompose
+            s.Coverage.glyphs=sorted(set(s.Coverage.glyphs)|{'uni1ECB'},key=f.getGlyphID)
+            ahead=s.LookAheadClassDef.classDefs
+            ahead['uni0309']=ahead['acutecomb'];ahead['uni0323']=ahead['uni0328']
+            for rule in s.ChainSubClassSet[decompose].ChainSubClassRule:
+                for rec in rule.SubstLookupRecord:
+                    for sub in subtables(lookups[rec.LookupListIndex]):sub.mapping['uni1ECB']=['dotlessi','uni0323']
+            return
+    raise AssertionError('soft-dotted lookup not found')
+
+def add_auxiliary(f,w,italic):
+    """Auxiliary letters of already supported languages, built only from
+    existing outlines: caron, circumflex and acute composites, T-bar, long s."""
+    cmap=f.getBestCmap();made={}
+    s=next(s for l in f['GPOS'].table.LookupList.Lookup for s in subtables(l) if s.LookupType==4)
+    marks=dict(zip(s.MarkCoverage.glyphs,s.MarkArray.MarkRecord));bases=dict(zip(s.BaseCoverage.glyphs,s.BaseArray.BaseRecord))
+    for ch in 'ŜŝǍǎǓǔǦǧǨǩȞȟǾǿ':
+        b,m=ud.normalize('NFD',ch) if ch not in 'Ǿǿ' else ({'Ǿ':'Ø','ǿ':'ø'}[ch],'\u0301')
+        base=cmap[ord(b)];mark=cmap[ord(m)]
+        if ch.isupper():mark+='.case'
+        a=bases[base].BaseAnchor[marks[mark].Class];c=marks[mark].MarkAnchor
+        n='uni%04X'%ord(ch);comp(f,n,[(base,0,0,1,1),(mark,a.XCoordinate-c.XCoordinate,a.YCoordinate-c.YCoordinate,1,1)],f['hmtx'][base][0],ord(ch));made[n]=base
+    comp(f,'uni02BB',[('quoteleft',0,0,1,1)],f['hmtx']['quoteleft'][0],0x2BB);made['uni02BB']='quoteleft'
+    slant=SLANT if italic else 0;x0,y0,x1,y1=bounds(f,'hyphen');th=y1-y0
+    for ch,b,y,frac in (('Ŧ','T',300,.66),('ŧ','t',250,.88)):
+        if b=='t':th=round(th*.8);y=min(y,526-(y1-y0)-60-th) # keep clear of the crossbar
+        left,_,right,_=bounds(f,b);mid=f['hmtx'][b][0]/2+slant*(y+th/2-260) if b=='T' else (left+right)/2-(0 if not italic else 12);half=(right-left)*frac/2
+        p=TTGlyphPen(None);rect(TransformPen(p,(1,0,slant,1,-slant*(y+th/2),0)),mid-half,y,mid+half,y+th)
+        bar='ant.%sbar'%b;save_glyph(f,bar,p.glyph(),0)
+        n='uni%04X'%ord(ch);comp(f,n,[(b,0,0,1,1),(bar,0,0,1,1)],f['hmtx'][b][0],ord(ch));made[n]=b
+    # Long s: the stem-and-hook contour of f, without its crossbar.
+    rec=DecomposingRecordingPen(f.getGlyphSet());f.getGlyphSet()['f'].draw(rec)
+    contours=[];
+    for op in rec.value:
+        if op[0]=='moveTo':contours.append([])
+        contours[-1].append(op)
+    assert len(contours)==2,'f is expected to be stem plus crossbar'
+    stem=max(contours,key=lambda c:max(pt[1] for _,a in c for pt in a))
+    dx=bounds(f,'l')[0]-min(pt[0] for _,a in stem for pt in a)
+    p=TTGlyphPen(None);q=TransformPen(p,(1,0,0,1,dx,0))
+    for op,a in stem:getattr(q,op)(*a)
+    save_glyph(f,'longs',p.glyph(),f['hmtx']['f'][0]+dx,0x17F);made['longs']='f'
+    inherit_kerning(f,made)
+
+def clean_outlines(f):
+    """Corrections with no visible effect: contour direction and zero-length segments."""
+    glyphs=f.getGlyphSet()
+    for n in ('quotedblleft.ss08','quotedblright.ss08'):
+        p=TTGlyphPen(None);glyphs[n].draw(ReverseContourPen(p));save_glyph(f,n,p.glyph())
+    for n in f.getGlyphOrder():
+        g=f['glyf'][n]
+        if g.isComposite() or g.numberOfContours<1:continue
+        coords,ends,flags=g.getCoordinates(f['glyf']);start=0;drop=set()
+        for e in ends:
+            idx=list(range(start,e+1));start=e+1
+            for a,b in zip(idx,idx[1:]+idx[:1]):
+                if a!=b and coords[a]==coords[b] and flags[a]&1 and flags[b]&1:drop.add(b)
+        if not drop:continue
+        rec=DecomposingRecordingPen(glyphs);glyphs[n].draw(rec);p=TTGlyphPen(None);cur=None
+        for op,a in rec.value:
+            if op=='lineTo' and a[0]==cur:continue
+            getattr(p,op)(*a)
+            if a:cur=a[-1]
+        save_glyph(f,n,p.glyph())
+
+def set_overlap_flags(f):
+    """Flag exactly the glyphs whose contours overlap."""
+    glyphs=f.getGlyphSet()
+    for n in f.getGlyphOrder():
+        g=f['glyf'][n]
+        if not g.isComposite() and g.numberOfContours<1:continue
+        # Doubly covered regions make the signed contour areas exceed the filled area.
+        path=glyph_path(glyphs,n);pen=AreaPen(glyphs);glyphs[n].draw(pen)
+        path.simplify(fix_winding=True);filled=AreaPen();path.draw(filled)
+        overlap=abs(abs(pen.value)-abs(filled.value))>2
+        if g.isComposite():
+            for c in g.components:c.flags&=~0x0400
+            if overlap:g.components[0].flags|=0x0400 # OVERLAP_COMPOUND
+        else:
+            g.flags[0]=g.flags[0]&~0x40|(0x40 if overlap else 0) # OVERLAP_SIMPLE
 
 def flatten_components(f):
     """Replace nested composites by direct references to their leaf outlines.
@@ -254,18 +438,18 @@ def names(f,family,w,italic):
     legacy_style=('Bold Italic' if w==700 and italic else 'Bold' if w==700 else 'Italic' if italic else 'Regular')
     ps=family.replace(' ','')+'-'+style.replace(' ','')
     name=f['name']
-    strings={1:legacy_family,2:legacy_style,3:'1.000;ANT;'+ps,4:family+' '+style,5:'Version 1.000',6:ps,16:family,17:style,25:family.replace(' ','')}
+    strings={1:legacy_family,2:legacy_style,3:VERSION+';ANT;'+ps,4:family+' '+style,5:'Version '+VERSION,6:ps}
+    if w not in (400,700):strings.update({16:family,17:style}) # redundant when equal to IDs 1 and 2
     # Preserve original copyright, designer and OFL records verbatim.
-    for r in list(name.names):
-        if r.nameID in strings:name.removeNames(nameID=r.nameID,platformID=r.platformID,platEncID=r.platEncID,langID=r.langID)
-    for i,s in strings.items():
-        name.setName(s,i,3,1,0x409);name.setName(s,i,1,0,0)
+    # Obsolete Macintosh (platform 1) duplicates and variable-font-only names go.
+    name.names=[r for r in name.names if r.platformID==3 and r.nameID not in (1,2,3,4,5,6,16,17,25)]
+    for i,s in strings.items():name.setName(s,i,3,1,0x409)
     name.setName('Derived from DM Sans 4.004; Vietnamese extensions and Ant Sans adaptation.',10,3,1,0x409)
-    name.setName('Derived from DM Sans 4.004; Vietnamese extensions and Ant Sans adaptation.',10,1,0,0)
     os=f['OS/2'];os.usWeightClass=w
     os.fsSelection=(os.fsSelection & ~((1<<0)|(1<<5)|(1<<6))) | (1 if italic else 0) | (32 if w==700 else 0) | (64 if w!=700 and not italic else 0) # REGULAR follows nameID 2
+    os.fsSelection|=1<<8 # WWS: names use only weight and slope
     f['head'].macStyle=(1 if w==700 else 0)|(2 if italic else 0)
-    f['head'].fontRevision=1.0
+    f['head'].fontRevision=float(VERSION)
     f['post'].italicAngle=-8 if italic and f['post'].italicAngle==0 else f['post'].italicAngle
     os.achVendID='ANT '
     # Consistent line metrics, including upper stacked vowels and below-dot.
@@ -275,6 +459,13 @@ def names(f,family,w,italic):
     f['OS/2'].recalcUnicodeRanges(f);f['OS/2'].recalcCodePageRanges(f)
     f['OS/2'].ulCodePageRange1 |= 1<<8
     if 'STAT' in f:del f['STAT']
+    name.removeUnusedNames(f)
+    weight_value={'value':w,'name':weight,'flags':2 if w==400 else 0}
+    if w==400:weight_value['linkedValue']=700
+    slope={'value':1,'name':'Italic','flags':0} if italic else {'value':0,'name':'Roman','flags':2,'linkedValue':1}
+    buildStatTable(f,[{'tag':'wght','name':'Weight','values':[weight_value]},{'tag':'ital','name':'Italic','values':[slope]}],elidedFallbackName='Regular',macNames=False)
+    meta=f['meta']=newTable('meta');meta.data={'dlng':'Latn','slng':'Latn'}
+    os.xAvgCharWidth=os.recalcAvgCharWidth(f)
     if family.endswith('Mono'):
         f['post'].isFixedPitch=1
         os.xAvgCharWidth=640
@@ -287,12 +478,18 @@ def main():
         for w in WEIGHTS:
             f=instantiateVariableFont(TTFont(file),{'opsz':9,'wght':w},inplace=True)
             add_vietnamese(f,w,italic)
+            add_symbols(f,w)
+            add_mark_positioning(f,w,italic)
+            add_soft_dotted(f)
+            add_auxiliary(f,w,italic)
             flatten_components(f)
+            clean_outlines(f)
             for ismono in [False,True]:
                 if ismono and w not in (400,500,600,700):continue
                 g=copy.deepcopy(f)
                 family='Ant Sans Mono' if ismono else 'Ant Sans'
                 if ismono:mono(g,w,italic)
+                set_overlap_flags(g)
                 names(g,family,w,italic)
                 style=('Italic' if w==400 else WEIGHTS[w]+'Italic') if italic else WEIGHTS[w]
                 stem=family.replace(' ','')+'-'+style
@@ -306,7 +503,7 @@ def main():
                     assert advances<={0,640},advances
                 maxy=max(bounds(check,n)[3] for n in check.getGlyphOrder())
                 miny=min(bounds(check,n)[1] for n in check.getGlyphOrder())
-                result.append({'file':str(dest.relative_to(root)), 'name':check['name'].getDebugName(16),'style':check['name'].getDebugName(17),'weight':w,'italic':italic,'glyphs':len(check.getGlyphOrder()),'cmap':len(check.getBestCmap()),'vietnamese_coverage':len(VI),'max_y':maxy,'min_y':miny,'fixed_pitch':bool(check['post'].isFixedPitch)})
+                result.append({'file':str(dest.relative_to(root)), 'name':check['name'].getBestFamilyName(),'style':check['name'].getBestSubFamilyName(),'weight':w,'italic':italic,'glyphs':len(check.getGlyphOrder()),'cmap':len(check.getBestCmap()),'vietnamese_coverage':len(VI),'max_y':maxy,'min_y':miny,'fixed_pitch':bool(check['post'].isFixedPitch)})
                 (root/'web').mkdir(exist_ok=True);check.flavor='woff2';check.save(root/'web'/(stem+'.woff2'))
                 print(stem,'OK',maxy,miny,flush=True)
     (root/'qa'/'coverage.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))

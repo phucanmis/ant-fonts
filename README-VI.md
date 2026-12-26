@@ -1,12 +1,12 @@
 # Ant Fonts — font dùng chung cho SAPVN4ALL
 
-Bản tổng hợp v1.0.0 gồm **Ant Sans** cho giao diện/văn bản và **Ant Mono** cho terminal/code. Hỗ trợ tiếng Việt, tiếng Anh, bao gồm bộ cài Windows/Linux/macOS và font WOFF2 nhúng web.
+Bản tổng hợp v1.1.0 gồm **Ant Sans** cho giao diện/văn bản và **Ant Mono** cho terminal/code. Hỗ trợ tiếng Việt, tiếng Anh, bao gồm bộ cài Windows/Linux/macOS và font WOFF2 nhúng web.
 
 **Repository đích:** https://github.com/phucanmis/ant-fonts (Public).
 
-Sau khi repository có tag v1.0.0 và CDN đã được xác nhận hoạt động, thay CSS cũ bằng:
+Sau khi repository có tag v1.1.0 và CDN đã được xác nhận hoạt động, thay CSS cũ bằng:
 
-    @import url('https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.0.0/sapvn4all.css');
+    @import url('https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/sapvn4all.css');
 
     :root {
         --sapvn-font-ui: "Ant Sans", "Segoe UI", Arial, sans-serif;
