@@ -6,6 +6,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: font-qa-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   glyph-qa:
     strategy:
@@ -52,7 +55,14 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install playwright
-      - run: python -m playwright install --with-deps chromium firefox webkit
+      # Browser downloads occasionally stall on hosted runners: time out, then retry once.
+      - id: browsers
+        continue-on-error: true
+        timeout-minutes: 6
+        run: python -m playwright install --with-deps chromium firefox webkit
+      - if: steps.browsers.outcome != 'success'
+        timeout-minutes: 10
+        run: python -m playwright install --with-deps chromium firefox webkit
       - run: python scripts/test_browser.py
       - uses: actions/upload-artifact@v4
         if: always()
