@@ -10,6 +10,7 @@ Clone the repository, copy the CONTENTS of the package inside the clone (includi
 
     python -m pip install -r requirements.txt
     python scripts/verify_fonts.py
+    python scripts/check_release.py
     python -m pip install playwright
     python -m playwright install chromium firefox webkit
     python scripts/test_browser.py
@@ -29,26 +30,28 @@ Use the manually triggered Fontspector workflow. Report any failures and disting
 Use your authenticated account. Never include PATs, SSH keys or credentials in the repository. After review:
 
     git status
-    git add .
+    git add <the files you changed>
     git diff --cached --stat
-    git commit -m "Release Ant Fonts v1.1.0 with web assets and QA"
+    git commit
     git push origin main
 
-Check the Font QA GitHub Actions runs, fix any validated release-blocking defects and wait for green. Then create an immutable tag:
+Wait until the Font QA run of exactly this commit is green. Then create a new tag and push it (X.Y.Z is the next unused version):
 
-    git tag -a v1.1.0 -m "Ant Fonts v1.1.0"
-    git push origin v1.1.0
+    git tag -a vX.Y.Z -m "Ant Fonts vX.Y.Z"
+    git push origin vX.Y.Z
 
-If v1.1.0 already exists, inspect it. Do not overwrite a published tag. Use a new version for changed assets. A GitHub release can optionally add an installable TTF ZIP and licenses.
+After the tag exists on GitHub, add .github/releases/vX.Y.Z.md and push it to main. The Release workflow then makes the GitHub release, the ZIP and its .sha256. Never move or delete a published tag.
+
+`@1` on jsDelivr follows the newest 1.x tag after its cache expires, `@vX.Y.Z` never changes, and fonts installed on a computer are updated separately.
 
 ## 4. CDN URL
 
 Expected after the tag is published:
 
-- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/fonts.css
-- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/sapvn4all.css
-- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/web/ant-sans/AntSans-Regular.woff2
-- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/web/ant-mono/AntMono-Variable.woff2
+- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.2.1/fonts.css
+- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.2.1/sapvn4all.css
+- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.2.1/web/ant-sans/AntSans-Regular.woff2
+- https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.2.1/web/ant-mono/AntMono-Variable.woff2
 
 Check HTTP 200, actual stylesheet content, WOFF2 signature, content type and CORS. Check all CSS relative URLs. Verify real browser loading of a page referencing CDN CSS; HTTP 200 alone is insufficient. Wait for CDN propagation if needed. If blocked within a network, use an alternate host or self-host; with fallback CSS text remains readable. No CDN guarantees worldwide connectivity.
 
@@ -56,7 +59,7 @@ Check HTTP 200, actual stylesheet content, WOFF2 signature, content type and COR
 
 Replace old Google Fonts import with:
 
-    @import url('https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/sapvn4all.css');
+    @import url('https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.2.1/sapvn4all.css');
 
 The file defines --sapvn-font-ui, --sapvn-font-heading and --sapvn-font-code. Put @import before normal CSS rules. For HTML, a link element is usually more efficient. Offline apps can use the same local assets.
 

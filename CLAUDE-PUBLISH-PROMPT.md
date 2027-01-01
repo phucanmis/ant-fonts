@@ -1,5 +1,7 @@
 # Prompt for Claude Code — Ant Fonts production validation and public release
 
+> Historical: this prompt prepared the first publication (v1.0.0 and v1.1.0). For current releases follow PUBLISH-INSTRUCTIONS.md and CHANGELOG.md.
+
 You are the font engineering, QA and release owner for Ant Fonts. The user owns GitHub account phucanmis and wants to publish phucanmis/ant-fonts as a public repository. This ZIP is the complete proposed repository content. Ant Sans and Ant Mono are independent OFL-licensed adaptations of DM Sans 4.004 and JetBrains Mono 2.211.
 
 ## Goals
@@ -32,7 +34,7 @@ You are the font engineering, QA and release owner for Ant Fonts. The user owns 
 ## Target embedding CSS
 
     /* SAPVN4ALL TYPOGRAPHY — Ant Sans + Ant Mono */
-    @import url('https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.0.0/sapvn4all.css');
+    @import url('https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.2.1/sapvn4all.css');
 
     :root {
         --sapvn-font-ui: "Ant Sans", "Segoe UI", Arial, sans-serif;

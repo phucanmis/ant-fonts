@@ -2,7 +2,7 @@
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 WEIGHTS={100:'Thin',200:'ExtraLight',300:'Light',400:'Regular',500:'Medium',600:'SemiBold',700:'Bold',800:'ExtraBold',900:'Black',1000:'ExtraBlack'}
-out=['/* Ant Fonts v1.1.0 | SIL Open Font License 1.1 | Ant Sans + Ant Mono */',
+out=['/* Ant Fonts v1.2.1 | SIL Open Font License 1.1 | Ant Sans + Ant Mono */',
      '/* Full character coverage. No unicode-range subsets or remote dependencies. */']
 def face(family,style,weight,path):
     assert (ROOT/path).exists(),path

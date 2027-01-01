@@ -7,11 +7,21 @@ Ant Fonts is an independent open-font project for SAPVN4ALL, GreenDesktop, Unive
 
 The deprecated Ant Sans Mono is not included in the current distribution. The original project source is retained for reproducibility.
 
+## Version 1.2.1
+
+Package 1.2.1 contains Ant Sans 1.200 and Ant Mono 1.100. The v1.2.0 tag was published by mistake with the old Ant Sans 1.100 files; use 1.2.1 instead. See [CHANGELOG.md](CHANGELOG.md).
+
+Ant Sans uses slightly narrower Latin forms, with weight-specific adjustments to preserve space inside heavy letters. Diacritics and mark anchors follow the base letters. Digit widths, line metrics, family names and public paths are unchanged. Ant Mono remains at 1.100.
+
+The distributed Ant Sans files apply `projects/ant-sans/source/compact.py` once to the cleaned 1.100 static outlines. The source builder applies the same step after cleanup. Install the updated TTFs to replace local copies. Applications bundling web fonts must also refresh their assets.
+
+![Ant Sans 1.100 on the left, 1.200 on the right](docs/Ant-Sans-1.100-and-1.200.png)
+
 ## Embed on a website
 
-Import the v1.1.0 release from the CDN:
+Use the following CDN import to follow stable 1.x tags. Keep the same font family names.
 
-    @import url("https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/sapvn4all.css");
+    @import url("https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@1/sapvn4all.css");
 
     body { font-family: var(--sapvn-font-ui); }
     h1, h2, h3 { font-family: var(--sapvn-font-heading); }
@@ -19,9 +29,9 @@ Import the v1.1.0 release from the CDN:
 
 Or use an HTML link to fonts.css for general-purpose usage:
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/fonts.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@1/fonts.css">
 
-These URLs were verified live on 2026-12-26 in Chromium, Firefox and WebKit. Keep the URLs version-pinned. Updating requires a new release tag; never move a published tag.
+To pin a single release, replace `@1` with its exact tag: `@v1.2.1`. Allow time for CDN and browser caches to expire. Pushing to main alone does not update a version range. Never move a published tag.
 
 For offline use, copy fonts.css, sapvn4all.css and the entire web/ directory together, keeping relative paths. The CSS defines all weights and styles, no external dependencies, and font-display: swap. Segoe UI, Arial, Consolas and generic font fallback ensure text is visible when network font downloads fail. Exact visual appearance requires the intended font to load.
 
@@ -29,6 +39,7 @@ For offline use, copy fonts.css, sapvn4all.css and the entire web/ directory tog
 
     python -m pip install -r requirements.txt
     python scripts/verify_fonts.py
+    python scripts/check_release.py
     python -m http.server 8000
 
 Browse http://localhost:8000/ to preview the fonts. Browser QA:
@@ -54,7 +65,7 @@ GitHub Actions runs font coverage/shaping/integrity and browser QA. A separate m
 
 ## Build and versioning
 
-Run python scripts/build_all.py to rebuild into ignored .build directories and execute the original project QA without modifying committed binaries. Inspect outputs. Only after review, run python scripts/build_all.py --refresh to refresh distribution files, regenerate CSS/checksums and run release QA. A clean rebuild was executed for v1.1.0; see qa/LOCAL-VALIDATION.md.
+Run python scripts/build_all.py to rebuild into ignored .build directories and execute the original project QA without modifying committed binaries. Inspect outputs. Only after review, run python scripts/build_all.py --refresh to refresh distribution files, regenerate CSS/checksums and run release QA. After a build, run python scripts/check_release.py --build .build to compare it with the distributed Ant Sans files. Font versions (name ID 5) and the package version are separate numbers; both are set in scripts/check_release.py and scripts/generate_css.py.
 
 ## License
 

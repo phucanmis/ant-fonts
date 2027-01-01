@@ -1,4 +1,4 @@
-# Ant Sans 1.1.0
+# Ant Sans 1.200
 
 Ant Sans is an independent OFL-licensed adaptation of DM Sans 4.004. It adds Vietnamese language coverage while preserving the original Latin design at the 9-point optical size (a UI-oriented design). Ant Sans Mono is a custom fixed-width adaptation for terminals, logs, code and technical interfaces.
 
@@ -46,4 +46,4 @@ python source/build.py --upstream source/upstream --output .
 python source/verify.py
 ```
 
-Version 1.1.0 • 2026-12-26
+Version 1.200 • 2027-01-01

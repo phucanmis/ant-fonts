@@ -14,8 +14,9 @@ from fontTools.otlLib.builder import buildStatTable
 from fontTools.pens.areaPen import AreaPen
 from fontTools.pens.reverseContourPen import ReverseContourPen
 from fontTools.ttLib import newTable
-import math, pathops
-VERSION='1.100'
+import io, math, pathops
+from compact import compact_latin
+VERSION='1.200'
 
 WEIGHTS={100:'Thin',200:'ExtraLight',300:'Light',400:'Regular',500:'Medium',600:'SemiBold',700:'Bold',800:'ExtraBold',900:'Black',1000:'ExtraBlack'}
 MARKS={0x300:'gravecomb',0x301:'acutecomb',0x302:'uni0302',0x303:'tildecomb',0x306:'uni0306',0x309:'uni0309',0x31b:'uni031B',0x323:'uni0323'}
@@ -489,6 +490,9 @@ def main():
                 g=copy.deepcopy(f)
                 family='Ant Sans Mono' if ismono else 'Ant Sans'
                 if ismono:mono(g,w,italic)
+                else:
+                    # Save and reload first: the fitting starts from whole units, as in the released 1.200 files.
+                    b=io.BytesIO();g.save(b);b.seek(0);g=TTFont(b);compact_latin(g)
                 set_overlap_flags(g)
                 names(g,family,w,italic)
                 style=('Italic' if w==400 else WEIGHTS[w]+'Italic') if italic else WEIGHTS[w]

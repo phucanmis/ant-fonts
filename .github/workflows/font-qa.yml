@@ -23,11 +23,23 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
       - run: python scripts/verify_fonts.py
+      - run: python scripts/check_release.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: glyph-qa-${{ matrix.os }}
           path: qa/verification.json
+  # The sources must still produce the distributed Ant Sans files.
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/build_all.py
+      - run: python scripts/check_release.py --build .build
   # Vendor-neutral Fontspector profiles: any FAIL breaks the build.
   fontspector:
     runs-on: ubuntu-latest

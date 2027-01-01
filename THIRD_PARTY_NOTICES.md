@@ -8,7 +8,7 @@ Original type design: Colophon Foundry and Jonny Pinhorn, based on the Latin por
 Source distribution: https://github.com/google/fonts/tree/main/ofl/dmsans.
 License: SIL Open Font License 1.1, reproduced unchanged in licenses/Ant-Sans-OFL.txt.
 
-Independent changes: Vietnamese extension (horn, hook, below dots, stacked accents and currency), static optical-size-9 instances, Ant Sans naming. Current distribution excludes the former Ant Sans Mono.
+Independent changes: Vietnamese extension (horn, hook, below dots, stacked accents and currency), static optical-size-9 instances, Ant Sans naming, weight-specific Latin width adjustments and repositioned marks. Current distribution excludes the former Ant Sans Mono.
 
 ## Ant Mono
 

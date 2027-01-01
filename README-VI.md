@@ -1,20 +1,24 @@
 # Ant Fonts — font dùng chung cho SAPVN4ALL
 
-Bản tổng hợp v1.1.0 gồm **Ant Sans** cho giao diện/văn bản và **Ant Mono** cho terminal/code. Hỗ trợ tiếng Việt, tiếng Anh, bao gồm bộ cài Windows/Linux/macOS và font WOFF2 nhúng web.
+Bản tổng hợp v1.2.1 gồm **Ant Sans** cho giao diện/văn bản và **Ant Mono** cho terminal/code. Hỗ trợ tiếng Việt, tiếng Anh, bao gồm bộ cài Windows/Linux/macOS và font WOFF2 nhúng web.
 
 **Repository đích:** https://github.com/phucanmis/ant-fonts (Public).
 
-Thay CSS cũ bằng:
+Ant Sans 1.200 thu gọn thân chữ theo từng nhóm và độ đậm, đồng thời điều chỉnh vị trí dấu. Bộ font giữ nguyên tên, đường dẫn, chiều cao dòng và độ rộng chữ số. Ant Mono giữ nguyên phiên bản 1.100.
 
-    @import url('https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@v1.1.0/sapvn4all.css');
+Tag v1.2.0 đã phát hành nhầm với các tệp Ant Sans 1.100 cũ. Hãy dùng v1.2.1. Xem [CHANGELOG.md](CHANGELOG.md).
 
-    :root {
-        --sapvn-font-ui: "Ant Sans", "Segoe UI", Arial, sans-serif;
-        --sapvn-font-heading: "Ant Sans", "Segoe UI", Arial, sans-serif;
-        --sapvn-font-code: "Ant Mono", "JetBrains Mono", Consolas, monospace;
-    }
+## Cập nhật website
 
-File sapvn4all.css đã có sẵn các biến trên, chỉ cần import một dòng. URL đã được kiểm tra hoạt động ngày 2026-12-26.
+Dùng dòng import dưới đây để theo các bản phát hành 1.x trên jsDelivr.
+
+    @import url('https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@1/sapvn4all.css');
+
+File `sapvn4all.css` đã khai báo `--sapvn-font-ui` và `--sapvn-font-heading` cho Ant Sans, `--sapvn-font-code` cho Ant Mono. Có thể giữ nguyên `font-family: "Ant Sans"` hiện tại.
+
+Chỉ cập nhật nhánh main chưa đủ để link `@1` đổi phiên bản. Cần có tag mới và chờ bộ nhớ đệm làm mới. Để cố định một bản, thay `@1` bằng tag đầy đủ `@v1.2.1`.
+
+Máy tính đã cài font cần cập nhật các tệp TTF. Các ứng dụng tự lưu font cần thay tệp trong gói cài đặt.
 
 ## Dùng offline / Electron
 

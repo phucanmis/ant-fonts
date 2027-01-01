@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.200 — 2027-01-01 (package 1.2.1)
+- Latin letters about 3% narrower in running text, set per letter group and weight by source/compact.py; stems and sidebearings of broad letters are kept.
+- Accents and mark anchors follow the letters. Digit widths, vertical metrics, weight classes and names are unchanged.
+
 ## 1.1.0 — 2026-12-26
 - Marks now attach correctly on all ASCII letters, dotless forms and the dotted circle; ị, į and j lose their dot under top accents.
 - Corrected the self-folding outline of the hook above in SemiBold and heavier weights.
