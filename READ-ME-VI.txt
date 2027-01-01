@@ -1,0 +1,22 @@
+Ant Fonts 1.2.0 • phucanmis/ant-fonts
+
+Xem thử qua ảnh so sánh hoặc giải nén và mở ant-fonts/index.html.
+Font máy tính nằm trong ant-fonts/fonts/ant-sans/static/. Ant Mono giữ nguyên.
+Website dùng tệp cục bộ cần cập nhật fonts.css, sapvn4all.css và thư mục web/ cùng nhau.
+
+ĐỂ ĐẨY LÊN GITHUB TỪ KUBUNTU
+Giữ nguyên tệp ZIP. Mở Terminal trong thư mục tải xuống.
+Cần Python 3, Git và tài khoản phucanmis có quyền ghi. Nếu chưa đăng nhập GitHub CLI, chạy gh auth login và chọn GitHub.com, HTTPS, đăng nhập qua trình duyệt. Có thể dùng thông tin đăng nhập HTTPS đã cấu hình trong Git hoặc thêm --ssh nếu dùng khóa SSH.
+
+Kiểm tra tệp mà chưa đẩy lên GitHub
+python3 Ant-Fonts-v1.2.0.zip
+
+Cập nhật main và tạo tag v1.2.0
+python3 Ant-Fonts-v1.2.0.zip --publish
+
+Script __main__.py dùng bản sao tạm, chỉ thêm 48 tệp ghi trong publish-files.json và giữ lịch sử Git. Lệnh git push --atomic cập nhật main và tag cùng lúc. Nếu main đã có đủ bản cập nhật thì chỉ cần thêm tag. Dừng khi main thay đổi ngoài dự kiến, tag đã có hoặc GitHub chặn ghi. Không force push. Không tự cài font trên máy, không thay đổi website và không tạo trang GitHub Release.
+
+Sau khi thành công, xem kết quả kiểm thử tự động tại https://github.com/phucanmis/ant-fonts/actions
+Website muốn theo các tag 1.x chỉ cần đổi một lần sang
+@import url("https://cdn.jsdelivr.net/gh/phucanmis/ant-fonts@1/sapvn4all.css");
+Giữ nguyên font-family: "Ant Sans". Bộ nhớ đệm có thể làm chậm cập nhật.
